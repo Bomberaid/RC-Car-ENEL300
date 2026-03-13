@@ -1,0 +1,1000 @@
+13957 1741591318339 XXXX 1741591318339, Thread 13957: XXXX 1741591318339, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318437 XXXX 1741591318437, Thread 13957: XXXX 1741591318437, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318438 XXXX 1741591318438, Thread 13957: XXXX 1741591318438, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318538 XXXX 1741591318538, Thread 13957: XXXX 1741591318538, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318540 XXXX 1741591318540, Thread 13957: XXXX 1741591318540, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318638 XXXX 1741591318638, Thread 13957: XXXX 1741591318638, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318640 XXXX 1741591318640, Thread 13957: XXXX 1741591318640, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318738 XXXX 1741591318738, Thread 13957: XXXX 1741591318738, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318740 XXXX 1741591318740, Thread 13957: XXXX 1741591318740, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318838 XXXX 1741591318838, Thread 13957: XXXX 1741591318838, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318840 XXXX 1741591318840, Thread 13957: XXXX 1741591318840, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591318939 XXXX 1741591318939, Thread 13957: XXXX 1741591318939, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591318939 XXXX 1741591318939, Thread 13957: XXXX 1741591318939, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319038 XXXX 1741591319038, Thread 13957: XXXX 1741591319038, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319041 XXXX 1741591319041, Thread 13957: XXXX 1741591319041, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319139 XXXX 1741591319139, Thread 13957: XXXX 1741591319139, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319140 XXXX 1741591319140, Thread 13957: XXXX 1741591319140, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319240 XXXX 1741591319240, Thread 13957: XXXX 1741591319240, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319242 XXXX 1741591319242, Thread 13957: XXXX 1741591319242, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319340 XXXX 1741591319340, Thread 13957: XXXX 1741591319340, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319342 XXXX 1741591319342, Thread 13957: XXXX 1741591319342, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319441 XXXX 1741591319441, Thread 13957: XXXX 1741591319441, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319442 XXXX 1741591319442, Thread 13957: XXXX 1741591319442, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319542 XXXX 1741591319542, Thread 13957: XXXX 1741591319542, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319543 XXXX 1741591319543, Thread 13957: XXXX 1741591319543, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319642 XXXX 1741591319642, Thread 13957: XXXX 1741591319642, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319643 XXXX 1741591319643, Thread 13957: XXXX 1741591319643, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319743 XXXX 1741591319743, Thread 13957: XXXX 1741591319743, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319745 XXXX 1741591319745, Thread 13957: XXXX 1741591319745, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319843 XXXX 1741591319843, Thread 13957: XXXX 1741591319843, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319844 XXXX 1741591319844, Thread 13957: XXXX 1741591319844, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591319945 XXXX 1741591319945, Thread 13957: XXXX 1741591319945, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591319947 XXXX 1741591319947, Thread 13957: XXXX 1741591319947, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320047 XXXX 1741591320047, Thread 13957: XXXX 1741591320047, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320049 XXXX 1741591320049, Thread 13957: XXXX 1741591320049, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320147 XXXX 1741591320147, Thread 13957: XXXX 1741591320147, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320149 XXXX 1741591320149, Thread 13957: XXXX 1741591320149, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320247 XXXX 1741591320247, Thread 13957: XXXX 1741591320247, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320249 XXXX 1741591320249, Thread 13957: XXXX 1741591320249, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320348 XXXX 1741591320348, Thread 13957: XXXX 1741591320348, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320350 XXXX 1741591320350, Thread 13957: XXXX 1741591320350, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320450 XXXX 1741591320450, Thread 13957: XXXX 1741591320450, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320450 XXXX 1741591320450, Thread 13957: XXXX 1741591320450, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320549 XXXX 1741591320549, Thread 13957: XXXX 1741591320549, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320552 XXXX 1741591320552, Thread 13957: XXXX 1741591320552, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320651 XXXX 1741591320651, Thread 13957: XXXX 1741591320651, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320651 XXXX 1741591320651, Thread 13957: XXXX 1741591320651, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320751 XXXX 1741591320751, Thread 13957: XXXX 1741591320751, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320751 XXXX 1741591320751, Thread 13957: XXXX 1741591320751, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320850 XXXX 1741591320850, Thread 13957: XXXX 1741591320850, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320853 XXXX 1741591320853, Thread 13957: XXXX 1741591320853, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591320951 XXXX 1741591320951, Thread 13957: XXXX 1741591320951, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591320952 XXXX 1741591320952, Thread 13957: XXXX 1741591320952, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321052 XXXX 1741591321052, Thread 13957: XXXX 1741591321052, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321054 XXXX 1741591321054, Thread 13957: XXXX 1741591321054, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321153 XXXX 1741591321153, Thread 13957: XXXX 1741591321153, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321155 XXXX 1741591321155, Thread 13957: XXXX 1741591321155, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321253 XXXX 1741591321253, Thread 13957: XXXX 1741591321253, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321254 XXXX 1741591321254, Thread 13957: XXXX 1741591321254, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321355 XXXX 1741591321355, Thread 13957: XXXX 1741591321355, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321356 XXXX 1741591321356, Thread 13957: XXXX 1741591321356, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321455 XXXX 1741591321455, Thread 13957: XXXX 1741591321455, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321457 XXXX 1741591321457, Thread 13957: XXXX 1741591321457, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321555 XXXX 1741591321555, Thread 13957: XXXX 1741591321555, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321557 XXXX 1741591321557, Thread 13957: XXXX 1741591321557, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321658 XXXX 1741591321658, Thread 13957: XXXX 1741591321658, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321659 XXXX 1741591321659, Thread 13957: XXXX 1741591321659, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321758 XXXX 1741591321758, Thread 13957: XXXX 1741591321758, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321761 XXXX 1741591321761, Thread 13957: XXXX 1741591321761, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321859 XXXX 1741591321859, Thread 13957: XXXX 1741591321859, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321861 XXXX 1741591321861, Thread 13957: XXXX 1741591321861, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591321959 XXXX 1741591321959, Thread 13957: XXXX 1741591321959, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591321960 XXXX 1741591321960, Thread 13957: XXXX 1741591321960, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322060 XXXX 1741591322060, Thread 13957: XXXX 1741591322060, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322062 XXXX 1741591322062, Thread 13957: XXXX 1741591322062, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322161 XXXX 1741591322161, Thread 13957: XXXX 1741591322161, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322162 XXXX 1741591322162, Thread 13957: XXXX 1741591322162, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322262 XXXX 1741591322262, Thread 13957: XXXX 1741591322262, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322264 XXXX 1741591322264, Thread 13957: XXXX 1741591322264, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322363 XXXX 1741591322363, Thread 13957: XXXX 1741591322363, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322365 XXXX 1741591322365, Thread 13957: XXXX 1741591322365, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322463 XXXX 1741591322463, Thread 13957: XXXX 1741591322463, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322465 XXXX 1741591322465, Thread 13957: XXXX 1741591322465, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322563 XXXX 1741591322563, Thread 13957: XXXX 1741591322563, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322565 XXXX 1741591322565, Thread 13957: XXXX 1741591322565, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322665 XXXX 1741591322665, Thread 13957: XXXX 1741591322665, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322667 XXXX 1741591322667, Thread 13957: XXXX 1741591322667, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322766 XXXX 1741591322766, Thread 13957: XXXX 1741591322766, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322768 XXXX 1741591322768, Thread 13957: XXXX 1741591322768, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322868 XXXX 1741591322868, Thread 13957: XXXX 1741591322868, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322869 XXXX 1741591322869, Thread 13957: XXXX 1741591322869, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591322968 XXXX 1741591322968, Thread 13957: XXXX 1741591322968, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591322970 XXXX 1741591322970, Thread 13957: XXXX 1741591322970, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323069 XXXX 1741591323069, Thread 13957: XXXX 1741591323069, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323071 XXXX 1741591323071, Thread 13957: XXXX 1741591323071, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323169 XXXX 1741591323169, Thread 13957: XXXX 1741591323169, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323170 XXXX 1741591323170, Thread 13957: XXXX 1741591323170, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323270 XXXX 1741591323270, Thread 13957: XXXX 1741591323270, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323271 XXXX 1741591323271, Thread 13957: XXXX 1741591323271, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323371 XXXX 1741591323371, Thread 13957: XXXX 1741591323371, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323374 XXXX 1741591323374, Thread 13957: XXXX 1741591323374, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323471 XXXX 1741591323471, Thread 13957: XXXX 1741591323471, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323473 XXXX 1741591323473, Thread 13957: XXXX 1741591323473, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323571 XXXX 1741591323571, Thread 13957: XXXX 1741591323571, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323572 XXXX 1741591323572, Thread 13957: XXXX 1741591323572, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323672 XXXX 1741591323672, Thread 13957: XXXX 1741591323672, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323674 XXXX 1741591323674, Thread 13957: XXXX 1741591323674, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323772 XXXX 1741591323772, Thread 13957: XXXX 1741591323772, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323774 XXXX 1741591323774, Thread 13957: XXXX 1741591323774, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323873 XXXX 1741591323873, Thread 13957: XXXX 1741591323873, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323875 XXXX 1741591323875, Thread 13957: XXXX 1741591323875, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591323975 XXXX 1741591323974, Thread 13957: XXXX 1741591323974, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591323977 XXXX 1741591323977, Thread 13957: XXXX 1741591323977, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324074 XXXX 1741591324074, Thread 13957: XXXX 1741591324074, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324076 XXXX 1741591324076, Thread 13957: XXXX 1741591324076, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324175 XXXX 1741591324175, Thread 13957: XXXX 1741591324174, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324175 XXXX 1741591324175, Thread 13957: XXXX 1741591324175, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324274 XXXX 1741591324274, Thread 13957: XXXX 1741591324274, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324276 XXXX 1741591324276, Thread 13957: XXXX 1741591324276, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324374 XXXX 1741591324374, Thread 13957: XXXX 1741591324374, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324376 XXXX 1741591324376, Thread 13957: XXXX 1741591324376, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324474 XXXX 1741591324474, Thread 13957: XXXX 1741591324474, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324476 XXXX 1741591324476, Thread 13957: XXXX 1741591324476, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324574 XXXX 1741591324574, Thread 13957: XXXX 1741591324574, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324575 XXXX 1741591324575, Thread 13957: XXXX 1741591324575, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324675 XXXX 1741591324675, Thread 13957: XXXX 1741591324675, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324677 XXXX 1741591324677, Thread 13957: XXXX 1741591324677, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324775 XXXX 1741591324775, Thread 13957: XXXX 1741591324775, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324776 XXXX 1741591324776, Thread 13957: XXXX 1741591324776, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324877 XXXX 1741591324877, Thread 13957: XXXX 1741591324877, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324878 XXXX 1741591324878, Thread 13957: XXXX 1741591324878, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591324977 XXXX 1741591324977, Thread 13957: XXXX 1741591324977, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591324978 XXXX 1741591324978, Thread 13957: XXXX 1741591324978, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325079 XXXX 1741591325079, Thread 13957: XXXX 1741591325079, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325080 XXXX 1741591325080, Thread 13957: XXXX 1741591325080, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325179 XXXX 1741591325179, Thread 13957: XXXX 1741591325179, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325181 XXXX 1741591325181, Thread 13957: XXXX 1741591325181, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325279 XXXX 1741591325279, Thread 13957: XXXX 1741591325279, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325281 XXXX 1741591325281, Thread 13957: XXXX 1741591325281, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325379 XXXX 1741591325379, Thread 13957: XXXX 1741591325379, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325381 XXXX 1741591325381, Thread 13957: XXXX 1741591325381, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325480 XXXX 1741591325480, Thread 13957: XXXX 1741591325480, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325482 XXXX 1741591325482, Thread 13957: XXXX 1741591325482, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325582 XXXX 1741591325582, Thread 13957: XXXX 1741591325582, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325584 XXXX 1741591325584, Thread 13957: XXXX 1741591325584, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325683 XXXX 1741591325683, Thread 13957: XXXX 1741591325683, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325685 XXXX 1741591325685, Thread 13957: XXXX 1741591325685, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325784 XXXX 1741591325784, Thread 13957: XXXX 1741591325784, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325786 XXXX 1741591325786, Thread 13957: XXXX 1741591325786, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325884 XXXX 1741591325884, Thread 13957: XXXX 1741591325884, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325886 XXXX 1741591325886, Thread 13957: XXXX 1741591325886, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591325986 XXXX 1741591325986, Thread 13957: XXXX 1741591325986, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591325987 XXXX 1741591325987, Thread 13957: XXXX 1741591325987, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326086 XXXX 1741591326086, Thread 13957: XXXX 1741591326086, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326088 XXXX 1741591326088, Thread 13957: XXXX 1741591326088, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326187 XXXX 1741591326187, Thread 13957: XXXX 1741591326187, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326189 XXXX 1741591326189, Thread 13957: XXXX 1741591326189, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326289 XXXX 1741591326289, Thread 13957: XXXX 1741591326289, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326291 XXXX 1741591326291, Thread 13957: XXXX 1741591326291, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326390 XXXX 1741591326390, Thread 13957: XXXX 1741591326390, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326391 XXXX 1741591326391, Thread 13957: XXXX 1741591326391, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326492 XXXX 1741591326492, Thread 13957: XXXX 1741591326492, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326494 XXXX 1741591326494, Thread 13957: XXXX 1741591326494, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326593 XXXX 1741591326593, Thread 13957: XXXX 1741591326593, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326594 XXXX 1741591326594, Thread 13957: XXXX 1741591326594, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326695 XXXX 1741591326695, Thread 13957: XXXX 1741591326695, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326697 XXXX 1741591326697, Thread 13957: XXXX 1741591326697, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326796 XXXX 1741591326796, Thread 13957: XXXX 1741591326796, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326798 XXXX 1741591326798, Thread 13957: XXXX 1741591326798, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326898 XXXX 1741591326898, Thread 13957: XXXX 1741591326898, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326899 XXXX 1741591326899, Thread 13957: XXXX 1741591326899, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591326998 XXXX 1741591326998, Thread 13957: XXXX 1741591326998, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591326999 XXXX 1741591326999, Thread 13957: XXXX 1741591326999, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327098 XXXX 1741591327098, Thread 13957: XXXX 1741591327098, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327100 XXXX 1741591327100, Thread 13957: XXXX 1741591327100, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327198 XXXX 1741591327198, Thread 13957: XXXX 1741591327198, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327200 XXXX 1741591327200, Thread 13957: XXXX 1741591327200, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327298 XXXX 1741591327298, Thread 13957: XXXX 1741591327298, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327300 XXXX 1741591327300, Thread 13957: XXXX 1741591327300, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327398 XXXX 1741591327398, Thread 13957: XXXX 1741591327398, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327400 XXXX 1741591327400, Thread 13957: XXXX 1741591327400, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327498 XXXX 1741591327498, Thread 13957: XXXX 1741591327498, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327500 XXXX 1741591327500, Thread 13957: XXXX 1741591327500, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327599 XXXX 1741591327599, Thread 13957: XXXX 1741591327599, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327601 XXXX 1741591327601, Thread 13957: XXXX 1741591327601, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327700 XXXX 1741591327700, Thread 13957: XXXX 1741591327700, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327701 XXXX 1741591327701, Thread 13957: XXXX 1741591327701, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327801 XXXX 1741591327801, Thread 13957: XXXX 1741591327801, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327803 XXXX 1741591327803, Thread 13957: XXXX 1741591327803, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591327902 XXXX 1741591327902, Thread 13957: XXXX 1741591327902, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591327904 XXXX 1741591327904, Thread 13957: XXXX 1741591327904, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328003 XXXX 1741591328003, Thread 13957: XXXX 1741591328003, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328005 XXXX 1741591328005, Thread 13957: XXXX 1741591328005, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328105 XXXX 1741591328105, Thread 13957: XXXX 1741591328105, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328105 XXXX 1741591328105, Thread 13957: XXXX 1741591328105, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328206 XXXX 1741591328206, Thread 13957: XXXX 1741591328206, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328208 XXXX 1741591328208, Thread 13957: XXXX 1741591328208, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328307 XXXX 1741591328307, Thread 13957: XXXX 1741591328307, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328309 XXXX 1741591328309, Thread 13957: XXXX 1741591328309, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328408 XXXX 1741591328408, Thread 13957: XXXX 1741591328408, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328409 XXXX 1741591328409, Thread 13957: XXXX 1741591328409, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328507 XXXX 1741591328507, Thread 13957: XXXX 1741591328507, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328508 XXXX 1741591328508, Thread 13957: XXXX 1741591328508, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328607 XXXX 1741591328607, Thread 13957: XXXX 1741591328607, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328609 XXXX 1741591328609, Thread 13957: XXXX 1741591328609, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328709 XXXX 1741591328709, Thread 13957: XXXX 1741591328709, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328709 XXXX 1741591328709, Thread 13957: XXXX 1741591328709, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328809 XXXX 1741591328809, Thread 13957: XXXX 1741591328809, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328811 XXXX 1741591328811, Thread 13957: XXXX 1741591328811, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591328910 XXXX 1741591328910, Thread 13957: XXXX 1741591328910, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591328912 XXXX 1741591328912, Thread 13957: XXXX 1741591328912, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329013 XXXX 1741591329013, Thread 13957: XXXX 1741591329013, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329015 XXXX 1741591329015, Thread 13957: XXXX 1741591329015, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329114 XXXX 1741591329114, Thread 13957: XXXX 1741591329114, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329116 XXXX 1741591329116, Thread 13957: XXXX 1741591329116, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329215 XXXX 1741591329215, Thread 13957: XXXX 1741591329215, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329217 XXXX 1741591329217, Thread 13957: XXXX 1741591329217, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329315 XXXX 1741591329315, Thread 13957: XXXX 1741591329315, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329317 XXXX 1741591329317, Thread 13957: XXXX 1741591329317, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329415 XXXX 1741591329415, Thread 13957: XXXX 1741591329415, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329416 XXXX 1741591329416, Thread 13957: XXXX 1741591329416, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329516 XXXX 1741591329516, Thread 13957: XXXX 1741591329516, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329518 XXXX 1741591329518, Thread 13957: XXXX 1741591329518, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329616 XXXX 1741591329616, Thread 13957: XXXX 1741591329616, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329618 XXXX 1741591329618, Thread 13957: XXXX 1741591329618, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329717 XXXX 1741591329717, Thread 13957: XXXX 1741591329717, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329718 XXXX 1741591329718, Thread 13957: XXXX 1741591329718, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329817 XXXX 1741591329817, Thread 13957: XXXX 1741591329817, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329819 XXXX 1741591329819, Thread 13957: XXXX 1741591329819, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591329917 XXXX 1741591329917, Thread 13957: XXXX 1741591329917, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591329919 XXXX 1741591329919, Thread 13957: XXXX 1741591329919, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330017 XXXX 1741591330017, Thread 13957: XXXX 1741591330017, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330019 XXXX 1741591330019, Thread 13957: XXXX 1741591330019, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330118 XXXX 1741591330118, Thread 13957: XXXX 1741591330118, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330119 XXXX 1741591330119, Thread 13957: XXXX 1741591330119, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330220 XXXX 1741591330220, Thread 13957: XXXX 1741591330220, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330221 XXXX 1741591330221, Thread 13957: XXXX 1741591330221, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330320 XXXX 1741591330320, Thread 13957: XXXX 1741591330320, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330321 XXXX 1741591330321, Thread 13957: XXXX 1741591330321, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330423 XXXX 1741591330423, Thread 13957: XXXX 1741591330423, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330425 XXXX 1741591330425, Thread 13957: XXXX 1741591330425, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330523 XXXX 1741591330523, Thread 13957: XXXX 1741591330523, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330524 XXXX 1741591330524, Thread 13957: XXXX 1741591330524, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330625 XXXX 1741591330625, Thread 13957: XXXX 1741591330625, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330627 XXXX 1741591330627, Thread 13957: XXXX 1741591330627, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330727 XXXX 1741591330727, Thread 13957: XXXX 1741591330726, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330728 XXXX 1741591330728, Thread 13957: XXXX 1741591330728, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330827 XXXX 1741591330827, Thread 13957: XXXX 1741591330827, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330829 XXXX 1741591330829, Thread 13957: XXXX 1741591330829, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591330928 XXXX 1741591330928, Thread 13957: XXXX 1741591330928, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591330931 XXXX 1741591330931, Thread 13957: XXXX 1741591330931, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331028 XXXX 1741591331028, Thread 13957: XXXX 1741591331028, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331030 XXXX 1741591331030, Thread 13957: XXXX 1741591331030, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331129 XXXX 1741591331129, Thread 13957: XXXX 1741591331129, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331130 XXXX 1741591331130, Thread 13957: XXXX 1741591331130, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331229 XXXX 1741591331229, Thread 13957: XXXX 1741591331229, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331231 XXXX 1741591331231, Thread 13957: XXXX 1741591331231, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331330 XXXX 1741591331330, Thread 13957: XXXX 1741591331330, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331331 XXXX 1741591331331, Thread 13957: XXXX 1741591331331, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331431 XXXX 1741591331431, Thread 13957: XXXX 1741591331431, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331433 XXXX 1741591331433, Thread 13957: XXXX 1741591331433, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331532 XXXX 1741591331532, Thread 13957: XXXX 1741591331532, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331534 XXXX 1741591331534, Thread 13957: XXXX 1741591331534, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331633 XXXX 1741591331633, Thread 13957: XXXX 1741591331633, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331635 XXXX 1741591331635, Thread 13957: XXXX 1741591331635, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331733 XXXX 1741591331733, Thread 13957: XXXX 1741591331733, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331735 XXXX 1741591331735, Thread 13957: XXXX 1741591331735, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331834 XXXX 1741591331834, Thread 13957: XXXX 1741591331834, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331836 XXXX 1741591331836, Thread 13957: XXXX 1741591331836, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591331935 XXXX 1741591331935, Thread 13957: XXXX 1741591331935, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591331938 XXXX 1741591331938, Thread 13957: XXXX 1741591331938, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332036 XXXX 1741591332036, Thread 13957: XXXX 1741591332036, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332038 XXXX 1741591332038, Thread 13957: XXXX 1741591332038, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332138 XXXX 1741591332138, Thread 13957: XXXX 1741591332138, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332139 XXXX 1741591332139, Thread 13957: XXXX 1741591332139, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332238 XXXX 1741591332238, Thread 13957: XXXX 1741591332238, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332241 XXXX 1741591332241, Thread 13957: XXXX 1741591332241, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332338 XXXX 1741591332338, Thread 13957: XXXX 1741591332338, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332340 XXXX 1741591332340, Thread 13957: XXXX 1741591332340, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332438 XXXX 1741591332438, Thread 13957: XXXX 1741591332438, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332439 XXXX 1741591332439, Thread 13957: XXXX 1741591332439, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332540 XXXX 1741591332540, Thread 13957: XXXX 1741591332540, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332542 XXXX 1741591332542, Thread 13957: XXXX 1741591332542, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332642 XXXX 1741591332642, Thread 13957: XXXX 1741591332642, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332643 XXXX 1741591332643, Thread 13957: XXXX 1741591332643, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332743 XXXX 1741591332743, Thread 13957: XXXX 1741591332743, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332744 XXXX 1741591332744, Thread 13957: XXXX 1741591332744, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332842 XXXX 1741591332842, Thread 13957: XXXX 1741591332842, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332843 XXXX 1741591332843, Thread 13957: XXXX 1741591332843, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591332943 XXXX 1741591332943, Thread 13957: XXXX 1741591332943, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591332945 XXXX 1741591332945, Thread 13957: XXXX 1741591332945, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333044 XXXX 1741591333044, Thread 13957: XXXX 1741591333044, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333045 XXXX 1741591333045, Thread 13957: XXXX 1741591333045, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333144 XXXX 1741591333144, Thread 13957: XXXX 1741591333144, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333145 XXXX 1741591333145, Thread 13957: XXXX 1741591333145, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333244 XXXX 1741591333244, Thread 13957: XXXX 1741591333244, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333246 XXXX 1741591333246, Thread 13957: XXXX 1741591333246, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333344 XXXX 1741591333344, Thread 13957: XXXX 1741591333344, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333346 XXXX 1741591333346, Thread 13957: XXXX 1741591333346, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333444 XXXX 1741591333444, Thread 13957: XXXX 1741591333444, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333446 XXXX 1741591333446, Thread 13957: XXXX 1741591333446, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333546 XXXX 1741591333546, Thread 13957: XXXX 1741591333546, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333548 XXXX 1741591333548, Thread 13957: XXXX 1741591333548, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333647 XXXX 1741591333647, Thread 13957: XXXX 1741591333647, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333649 XXXX 1741591333649, Thread 13957: XXXX 1741591333649, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333748 XXXX 1741591333748, Thread 13957: XXXX 1741591333748, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333749 XXXX 1741591333749, Thread 13957: XXXX 1741591333749, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333849 XXXX 1741591333849, Thread 13957: XXXX 1741591333849, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333850 XXXX 1741591333850, Thread 13957: XXXX 1741591333850, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591333948 XXXX 1741591333948, Thread 13957: XXXX 1741591333948, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591333950 XXXX 1741591333950, Thread 13957: XXXX 1741591333950, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334051 XXXX 1741591334051, Thread 13957: XXXX 1741591334051, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334052 XXXX 1741591334052, Thread 13957: XXXX 1741591334052, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334150 XXXX 1741591334150, Thread 13957: XXXX 1741591334150, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334152 XXXX 1741591334152, Thread 13957: XXXX 1741591334152, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334251 XXXX 1741591334251, Thread 13957: XXXX 1741591334251, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334252 XXXX 1741591334252, Thread 13957: XXXX 1741591334252, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334352 XXXX 1741591334352, Thread 13957: XXXX 1741591334352, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334353 XXXX 1741591334353, Thread 13957: XXXX 1741591334353, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334453 XXXX 1741591334453, Thread 13957: XXXX 1741591334453, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334455 XXXX 1741591334455, Thread 13957: XXXX 1741591334455, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334554 XXXX 1741591334554, Thread 13957: XXXX 1741591334554, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334556 XXXX 1741591334556, Thread 13957: XXXX 1741591334556, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334655 XXXX 1741591334655, Thread 13957: XXXX 1741591334655, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334656 XXXX 1741591334656, Thread 13957: XXXX 1741591334656, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334756 XXXX 1741591334756, Thread 13957: XXXX 1741591334756, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334757 XXXX 1741591334757, Thread 13957: XXXX 1741591334757, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334856 XXXX 1741591334856, Thread 13957: XXXX 1741591334856, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334857 XXXX 1741591334857, Thread 13957: XXXX 1741591334857, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591334957 XXXX 1741591334957, Thread 13957: XXXX 1741591334957, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591334958 XXXX 1741591334958, Thread 13957: XXXX 1741591334958, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335057 XXXX 1741591335057, Thread 13957: XXXX 1741591335057, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335059 XXXX 1741591335059, Thread 13957: XXXX 1741591335059, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335160 XXXX 1741591335160, Thread 13957: XXXX 1741591335160, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335161 XXXX 1741591335161, Thread 13957: XXXX 1741591335161, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335261 XXXX 1741591335261, Thread 13957: XXXX 1741591335261, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335262 XXXX 1741591335262, Thread 13957: XXXX 1741591335262, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335361 XXXX 1741591335361, Thread 13957: XXXX 1741591335361, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335362 XXXX 1741591335362, Thread 13957: XXXX 1741591335362, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335462 XXXX 1741591335462, Thread 13957: XXXX 1741591335462, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335464 XXXX 1741591335464, Thread 13957: XXXX 1741591335464, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335562 XXXX 1741591335562, Thread 13957: XXXX 1741591335562, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335564 XXXX 1741591335564, Thread 13957: XXXX 1741591335564, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335662 XXXX 1741591335662, Thread 13957: XXXX 1741591335662, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335664 XXXX 1741591335664, Thread 13957: XXXX 1741591335664, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335764 XXXX 1741591335764, Thread 13957: XXXX 1741591335764, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335765 XXXX 1741591335765, Thread 13957: XXXX 1741591335765, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335864 XXXX 1741591335864, Thread 13957: XXXX 1741591335864, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335866 XXXX 1741591335866, Thread 13957: XXXX 1741591335866, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591335964 XXXX 1741591335964, Thread 13957: XXXX 1741591335964, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591335965 XXXX 1741591335965, Thread 13957: XXXX 1741591335965, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336066 XXXX 1741591336066, Thread 13957: XXXX 1741591336066, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336067 XXXX 1741591336067, Thread 13957: XXXX 1741591336067, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336168 XXXX 1741591336168, Thread 13957: XXXX 1741591336168, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336169 XXXX 1741591336169, Thread 13957: XXXX 1741591336169, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336269 XXXX 1741591336269, Thread 13957: XXXX 1741591336269, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336271 XXXX 1741591336271, Thread 13957: XXXX 1741591336271, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336371 XXXX 1741591336371, Thread 13957: XXXX 1741591336371, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336372 XXXX 1741591336372, Thread 13957: XXXX 1741591336372, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336470 XXXX 1741591336470, Thread 13957: XXXX 1741591336470, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336472 XXXX 1741591336472, Thread 13957: XXXX 1741591336472, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336571 XXXX 1741591336571, Thread 13957: XXXX 1741591336571, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336574 XXXX 1741591336574, Thread 13957: XXXX 1741591336574, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336672 XXXX 1741591336672, Thread 13957: XXXX 1741591336672, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336673 XXXX 1741591336673, Thread 13957: XXXX 1741591336673, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336773 XXXX 1741591336773, Thread 13957: XXXX 1741591336773, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336775 XXXX 1741591336775, Thread 13957: XXXX 1741591336775, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336875 XXXX 1741591336875, Thread 13957: XXXX 1741591336875, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336877 XXXX 1741591336877, Thread 13957: XXXX 1741591336877, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591336976 XXXX 1741591336976, Thread 13957: XXXX 1741591336976, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591336978 XXXX 1741591336978, Thread 13957: XXXX 1741591336978, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337079 XXXX 1741591337079, Thread 13957: XXXX 1741591337079, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337080 XXXX 1741591337080, Thread 13957: XXXX 1741591337080, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337180 XXXX 1741591337180, Thread 13957: XXXX 1741591337180, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337182 XXXX 1741591337182, Thread 13957: XXXX 1741591337182, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337281 XXXX 1741591337281, Thread 13957: XXXX 1741591337281, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337283 XXXX 1741591337283, Thread 13957: XXXX 1741591337283, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337382 XXXX 1741591337382, Thread 13957: XXXX 1741591337382, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337384 XXXX 1741591337384, Thread 13957: XXXX 1741591337384, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337483 XXXX 1741591337483, Thread 13957: XXXX 1741591337483, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337485 XXXX 1741591337485, Thread 13957: XXXX 1741591337485, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337583 XXXX 1741591337583, Thread 13957: XXXX 1741591337583, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337585 XXXX 1741591337585, Thread 13957: XXXX 1741591337585, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337683 XXXX 1741591337683, Thread 13957: XXXX 1741591337683, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337685 XXXX 1741591337685, Thread 13957: XXXX 1741591337685, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337784 XXXX 1741591337784, Thread 13957: XXXX 1741591337784, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337786 XXXX 1741591337786, Thread 13957: XXXX 1741591337786, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337885 XXXX 1741591337885, Thread 13957: XXXX 1741591337885, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337887 XXXX 1741591337887, Thread 13957: XXXX 1741591337887, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591337988 XXXX 1741591337988, Thread 13957: XXXX 1741591337987, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591337989 XXXX 1741591337989, Thread 13957: XXXX 1741591337989, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338087 XXXX 1741591338087, Thread 13957: XXXX 1741591338087, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338089 XXXX 1741591338089, Thread 13957: XXXX 1741591338089, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338188 XXXX 1741591338188, Thread 13957: XXXX 1741591338188, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338190 XXXX 1741591338190, Thread 13957: XXXX 1741591338190, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338290 XXXX 1741591338290, Thread 13957: XXXX 1741591338290, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338292 XXXX 1741591338292, Thread 13957: XXXX 1741591338292, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338391 XXXX 1741591338391, Thread 13957: XXXX 1741591338391, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338392 XXXX 1741591338392, Thread 13957: XXXX 1741591338392, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338491 XXXX 1741591338491, Thread 13957: XXXX 1741591338491, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338493 XXXX 1741591338493, Thread 13957: XXXX 1741591338493, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338592 XXXX 1741591338592, Thread 13957: XXXX 1741591338592, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338594 XXXX 1741591338594, Thread 13957: XXXX 1741591338594, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338694 XXXX 1741591338694, Thread 13957: XXXX 1741591338694, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338695 XXXX 1741591338695, Thread 13957: XXXX 1741591338695, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338794 XXXX 1741591338794, Thread 13957: XXXX 1741591338794, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338795 XXXX 1741591338795, Thread 13957: XXXX 1741591338795, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338895 XXXX 1741591338895, Thread 13957: XXXX 1741591338895, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338896 XXXX 1741591338896, Thread 13957: XXXX 1741591338896, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591338995 XXXX 1741591338995, Thread 13957: XXXX 1741591338995, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591338997 XXXX 1741591338997, Thread 13957: XXXX 1741591338997, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339094 XXXX 1741591339094, Thread 13957: XXXX 1741591339094, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339096 XXXX 1741591339096, Thread 13957: XXXX 1741591339096, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339195 XXXX 1741591339195, Thread 13957: XXXX 1741591339195, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339197 XXXX 1741591339197, Thread 13957: XXXX 1741591339197, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339297 XXXX 1741591339297, Thread 13957: XXXX 1741591339297, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339299 XXXX 1741591339299, Thread 13957: XXXX 1741591339299, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339398 XXXX 1741591339398, Thread 13957: XXXX 1741591339398, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339400 XXXX 1741591339400, Thread 13957: XXXX 1741591339400, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339498 XXXX 1741591339498, Thread 13957: XXXX 1741591339498, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339499 XXXX 1741591339499, Thread 13957: XXXX 1741591339499, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339600 XXXX 1741591339600, Thread 13957: XXXX 1741591339600, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339601 XXXX 1741591339601, Thread 13957: XXXX 1741591339601, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339701 XXXX 1741591339701, Thread 13957: XXXX 1741591339701, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339702 XXXX 1741591339702, Thread 13957: XXXX 1741591339702, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339801 XXXX 1741591339801, Thread 13957: XXXX 1741591339801, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339803 XXXX 1741591339803, Thread 13957: XXXX 1741591339803, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591339903 XXXX 1741591339903, Thread 13957: XXXX 1741591339903, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591339905 XXXX 1741591339905, Thread 13957: XXXX 1741591339905, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340004 XXXX 1741591340004, Thread 13957: XXXX 1741591340004, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340005 XXXX 1741591340005, Thread 13957: XXXX 1741591340005, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340105 XXXX 1741591340105, Thread 13957: XXXX 1741591340105, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340107 XXXX 1741591340107, Thread 13957: XXXX 1741591340107, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340205 XXXX 1741591340205, Thread 13957: XXXX 1741591340205, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340206 XXXX 1741591340206, Thread 13957: XXXX 1741591340206, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340307 XXXX 1741591340307, Thread 13957: XXXX 1741591340307, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340308 XXXX 1741591340308, Thread 13957: XXXX 1741591340308, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340406 XXXX 1741591340406, Thread 13957: XXXX 1741591340406, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340407 XXXX 1741591340407, Thread 13957: XXXX 1741591340407, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340507 XXXX 1741591340507, Thread 13957: XXXX 1741591340507, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340509 XXXX 1741591340509, Thread 13957: XXXX 1741591340509, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340608 XXXX 1741591340608, Thread 13957: XXXX 1741591340608, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340609 XXXX 1741591340609, Thread 13957: XXXX 1741591340609, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340709 XXXX 1741591340709, Thread 13957: XXXX 1741591340709, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340710 XXXX 1741591340710, Thread 13957: XXXX 1741591340710, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340810 XXXX 1741591340810, Thread 13957: XXXX 1741591340810, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340810 XXXX 1741591340810, Thread 13957: XXXX 1741591340810, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591340910 XXXX 1741591340910, Thread 13957: XXXX 1741591340910, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591340911 XXXX 1741591340911, Thread 13957: XXXX 1741591340911, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341011 XXXX 1741591341011, Thread 13957: XXXX 1741591341011, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341013 XXXX 1741591341013, Thread 13957: XXXX 1741591341013, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341112 XXXX 1741591341112, Thread 13957: XXXX 1741591341112, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341114 XXXX 1741591341114, Thread 13957: XXXX 1741591341114, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341214 XXXX 1741591341214, Thread 13957: XXXX 1741591341214, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341214 XXXX 1741591341214, Thread 13957: XXXX 1741591341214, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341315 XXXX 1741591341315, Thread 13957: XXXX 1741591341315, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341317 XXXX 1741591341317, Thread 13957: XXXX 1741591341317, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341416 XXXX 1741591341416, Thread 13957: XXXX 1741591341416, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341418 XXXX 1741591341418, Thread 13957: XXXX 1741591341418, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341516 XXXX 1741591341516, Thread 13957: XXXX 1741591341516, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341518 XXXX 1741591341518, Thread 13957: XXXX 1741591341518, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341618 XXXX 1741591341618, Thread 13957: XXXX 1741591341618, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341619 XXXX 1741591341619, Thread 13957: XXXX 1741591341619, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341717 XXXX 1741591341717, Thread 13957: XXXX 1741591341717, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341719 XXXX 1741591341719, Thread 13957: XXXX 1741591341719, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341817 XXXX 1741591341817, Thread 13957: XXXX 1741591341817, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341819 XXXX 1741591341819, Thread 13957: XXXX 1741591341819, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591341919 XXXX 1741591341919, Thread 13957: XXXX 1741591341919, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591341920 XXXX 1741591341920, Thread 13957: XXXX 1741591341920, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342019 XXXX 1741591342019, Thread 13957: XXXX 1741591342019, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342021 XXXX 1741591342021, Thread 13957: XXXX 1741591342021, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342120 XXXX 1741591342120, Thread 13957: XXXX 1741591342120, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342123 XXXX 1741591342123, Thread 13957: XXXX 1741591342123, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342220 XXXX 1741591342220, Thread 13957: XXXX 1741591342220, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342222 XXXX 1741591342222, Thread 13957: XXXX 1741591342222, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342323 XXXX 1741591342323, Thread 13957: XXXX 1741591342323, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342324 XXXX 1741591342324, Thread 13957: XXXX 1741591342324, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342423 XXXX 1741591342423, Thread 13957: XXXX 1741591342423, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342425 XXXX 1741591342425, Thread 13957: XXXX 1741591342425, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342524 XXXX 1741591342524, Thread 13957: XXXX 1741591342524, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342526 XXXX 1741591342526, Thread 13957: XXXX 1741591342526, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342625 XXXX 1741591342625, Thread 13957: XXXX 1741591342625, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342627 XXXX 1741591342627, Thread 13957: XXXX 1741591342627, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342725 XXXX 1741591342725, Thread 13957: XXXX 1741591342725, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342727 XXXX 1741591342727, Thread 13957: XXXX 1741591342727, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342827 XXXX 1741591342827, Thread 13957: XXXX 1741591342827, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342828 XXXX 1741591342828, Thread 13957: XXXX 1741591342828, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591342928 XXXX 1741591342928, Thread 13957: XXXX 1741591342928, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591342930 XXXX 1741591342930, Thread 13957: XXXX 1741591342930, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343029 XXXX 1741591343029, Thread 13957: XXXX 1741591343029, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343031 XXXX 1741591343031, Thread 13957: XXXX 1741591343031, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343130 XXXX 1741591343130, Thread 13957: XXXX 1741591343130, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343132 XXXX 1741591343132, Thread 13957: XXXX 1741591343132, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343232 XXXX 1741591343232, Thread 13957: XXXX 1741591343232, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343233 XXXX 1741591343233, Thread 13957: XXXX 1741591343233, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343333 XXXX 1741591343333, Thread 13957: XXXX 1741591343333, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343335 XXXX 1741591343335, Thread 13957: XXXX 1741591343335, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343434 XXXX 1741591343434, Thread 13957: XXXX 1741591343434, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343435 XXXX 1741591343435, Thread 13957: XXXX 1741591343435, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343534 XXXX 1741591343534, Thread 13957: XXXX 1741591343534, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343536 XXXX 1741591343536, Thread 13957: XXXX 1741591343536, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343636 XXXX 1741591343636, Thread 13957: XXXX 1741591343636, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343637 XXXX 1741591343637, Thread 13957: XXXX 1741591343637, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343736 XXXX 1741591343736, Thread 13957: XXXX 1741591343736, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343739 XXXX 1741591343739, Thread 13957: XXXX 1741591343739, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343836 XXXX 1741591343836, Thread 13957: XXXX 1741591343836, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343838 XXXX 1741591343838, Thread 13957: XXXX 1741591343838, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591343937 XXXX 1741591343937, Thread 13957: XXXX 1741591343937, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591343939 XXXX 1741591343939, Thread 13957: XXXX 1741591343939, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344037 XXXX 1741591344037, Thread 13957: XXXX 1741591344037, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344039 XXXX 1741591344039, Thread 13957: XXXX 1741591344039, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344137 XXXX 1741591344137, Thread 13957: XXXX 1741591344137, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344140 XXXX 1741591344140, Thread 13957: XXXX 1741591344140, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344238 XXXX 1741591344238, Thread 13957: XXXX 1741591344238, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344240 XXXX 1741591344240, Thread 13957: XXXX 1741591344240, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344338 XXXX 1741591344338, Thread 13957: XXXX 1741591344338, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344340 XXXX 1741591344340, Thread 13957: XXXX 1741591344340, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344440 XXXX 1741591344440, Thread 13957: XXXX 1741591344440, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344441 XXXX 1741591344441, Thread 13957: XXXX 1741591344441, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344542 XXXX 1741591344542, Thread 13957: XXXX 1741591344542, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344543 XXXX 1741591344543, Thread 13957: XXXX 1741591344543, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344644 XXXX 1741591344644, Thread 13957: XXXX 1741591344644, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344645 XXXX 1741591344645, Thread 13957: XXXX 1741591344645, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344744 XXXX 1741591344744, Thread 13957: XXXX 1741591344744, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344746 XXXX 1741591344746, Thread 13957: XXXX 1741591344746, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344846 XXXX 1741591344846, Thread 13957: XXXX 1741591344846, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344848 XXXX 1741591344848, Thread 13957: XXXX 1741591344848, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591344947 XXXX 1741591344947, Thread 13957: XXXX 1741591344947, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591344948 XXXX 1741591344948, Thread 13957: XXXX 1741591344948, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345047 XXXX 1741591345047, Thread 13957: XXXX 1741591345047, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345048 XXXX 1741591345048, Thread 13957: XXXX 1741591345048, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345148 XXXX 1741591345148, Thread 13957: XXXX 1741591345148, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345149 XXXX 1741591345149, Thread 13957: XXXX 1741591345149, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345248 XXXX 1741591345248, Thread 13957: XXXX 1741591345248, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345251 XXXX 1741591345251, Thread 13957: XXXX 1741591345251, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345348 XXXX 1741591345348, Thread 13957: XXXX 1741591345348, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345348 XXXX 1741591345348, Thread 13957: XXXX 1741591345348, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345450 XXXX 1741591345450, Thread 13957: XXXX 1741591345450, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345451 XXXX 1741591345451, Thread 13957: XXXX 1741591345451, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345549 XXXX 1741591345549, Thread 13957: XXXX 1741591345549, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345551 XXXX 1741591345551, Thread 13957: XXXX 1741591345551, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345651 XXXX 1741591345651, Thread 13957: XXXX 1741591345651, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345652 XXXX 1741591345652, Thread 13957: XXXX 1741591345652, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345752 XXXX 1741591345752, Thread 13957: XXXX 1741591345752, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345755 XXXX 1741591345755, Thread 13957: XXXX 1741591345755, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345852 XXXX 1741591345852, Thread 13957: XXXX 1741591345852, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345855 XXXX 1741591345855, Thread 13957: XXXX 1741591345855, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591345953 XXXX 1741591345953, Thread 13957: XXXX 1741591345953, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591345955 XXXX 1741591345955, Thread 13957: XXXX 1741591345955, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346054 XXXX 1741591346054, Thread 13957: XXXX 1741591346054, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346056 XXXX 1741591346056, Thread 13957: XXXX 1741591346056, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346154 XXXX 1741591346154, Thread 13957: XXXX 1741591346154, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346156 XXXX 1741591346156, Thread 13957: XXXX 1741591346156, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346255 XXXX 1741591346255, Thread 13957: XXXX 1741591346255, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346256 XXXX 1741591346256, Thread 13957: XXXX 1741591346256, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346357 XXXX 1741591346357, Thread 13957: XXXX 1741591346357, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346358 XXXX 1741591346358, Thread 13957: XXXX 1741591346358, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346458 XXXX 1741591346458, Thread 13957: XXXX 1741591346458, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346459 XXXX 1741591346459, Thread 13957: XXXX 1741591346459, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346558 XXXX 1741591346558, Thread 13957: XXXX 1741591346558, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346559 XXXX 1741591346559, Thread 13957: XXXX 1741591346559, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346660 XXXX 1741591346660, Thread 13957: XXXX 1741591346660, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346662 XXXX 1741591346662, Thread 13957: XXXX 1741591346662, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346761 XXXX 1741591346761, Thread 13957: XXXX 1741591346761, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346762 XXXX 1741591346762, Thread 13957: XXXX 1741591346762, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346863 XXXX 1741591346863, Thread 13957: XXXX 1741591346863, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346864 XXXX 1741591346864, Thread 13957: XXXX 1741591346864, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591346963 XXXX 1741591346963, Thread 13957: XXXX 1741591346963, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591346965 XXXX 1741591346965, Thread 13957: XXXX 1741591346965, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347063 XXXX 1741591347063, Thread 13957: XXXX 1741591347063, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347064 XXXX 1741591347064, Thread 13957: XXXX 1741591347064, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347165 XXXX 1741591347165, Thread 13957: XXXX 1741591347165, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347166 XXXX 1741591347166, Thread 13957: XXXX 1741591347166, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347267 XXXX 1741591347267, Thread 13957: XXXX 1741591347267, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347268 XXXX 1741591347268, Thread 13957: XXXX 1741591347268, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347369 XXXX 1741591347369, Thread 13957: XXXX 1741591347369, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347370 XXXX 1741591347370, Thread 13957: XXXX 1741591347370, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347470 XXXX 1741591347470, Thread 13957: XXXX 1741591347470, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347471 XXXX 1741591347471, Thread 13957: XXXX 1741591347471, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347571 XXXX 1741591347571, Thread 13957: XXXX 1741591347571, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347573 XXXX 1741591347573, Thread 13957: XXXX 1741591347573, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347674 XXXX 1741591347674, Thread 13957: XXXX 1741591347674, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347675 XXXX 1741591347675, Thread 13957: XXXX 1741591347675, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347774 XXXX 1741591347774, Thread 13957: XXXX 1741591347774, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347775 XXXX 1741591347775, Thread 13957: XXXX 1741591347775, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347874 XXXX 1741591347874, Thread 13957: XXXX 1741591347874, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347876 XXXX 1741591347876, Thread 13957: XXXX 1741591347876, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591347975 XXXX 1741591347975, Thread 13957: XXXX 1741591347975, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591347977 XXXX 1741591347977, Thread 13957: XXXX 1741591347977, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348075 XXXX 1741591348075, Thread 13957: XXXX 1741591348075, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348077 XXXX 1741591348077, Thread 13957: XXXX 1741591348077, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348175 XXXX 1741591348175, Thread 13957: XXXX 1741591348175, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348177 XXXX 1741591348177, Thread 13957: XXXX 1741591348177, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348276 XXXX 1741591348276, Thread 13957: XXXX 1741591348276, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348278 XXXX 1741591348278, Thread 13957: XXXX 1741591348278, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348379 XXXX 1741591348379, Thread 13957: XXXX 1741591348379, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348380 XXXX 1741591348380, Thread 13957: XXXX 1741591348380, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348480 XXXX 1741591348480, Thread 13957: XXXX 1741591348480, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348481 XXXX 1741591348481, Thread 13957: XXXX 1741591348481, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348579 XXXX 1741591348579, Thread 13957: XXXX 1741591348579, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348581 XXXX 1741591348581, Thread 13957: XXXX 1741591348581, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348681 XXXX 1741591348681, Thread 13957: XXXX 1741591348681, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348683 XXXX 1741591348683, Thread 13957: XXXX 1741591348683, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348781 XXXX 1741591348781, Thread 13957: XXXX 1741591348781, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348784 XXXX 1741591348784, Thread 13957: XXXX 1741591348784, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348881 XXXX 1741591348881, Thread 13957: XXXX 1741591348881, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348883 XXXX 1741591348883, Thread 13957: XXXX 1741591348883, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591348981 XXXX 1741591348981, Thread 13957: XXXX 1741591348981, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591348983 XXXX 1741591348983, Thread 13957: XXXX 1741591348983, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349083 XXXX 1741591349083, Thread 13957: XXXX 1741591349083, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349085 XXXX 1741591349085, Thread 13957: XXXX 1741591349085, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349185 XXXX 1741591349185, Thread 13957: XXXX 1741591349185, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349186 XXXX 1741591349186, Thread 13957: XXXX 1741591349186, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349287 XXXX 1741591349287, Thread 13957: XXXX 1741591349287, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349289 XXXX 1741591349289, Thread 13957: XXXX 1741591349289, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349388 XXXX 1741591349388, Thread 13957: XXXX 1741591349388, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349389 XXXX 1741591349389, Thread 13957: XXXX 1741591349389, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349488 XXXX 1741591349488, Thread 13957: XXXX 1741591349488, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349488 XXXX 1741591349488, Thread 13957: XXXX 1741591349488, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349590 XXXX 1741591349590, Thread 13957: XXXX 1741591349590, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349592 XXXX 1741591349592, Thread 13957: XXXX 1741591349592, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349690 XXXX 1741591349690, Thread 13957: XXXX 1741591349690, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349692 XXXX 1741591349692, Thread 13957: XXXX 1741591349692, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349791 XXXX 1741591349791, Thread 13957: XXXX 1741591349791, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349792 XXXX 1741591349792, Thread 13957: XXXX 1741591349792, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349893 XXXX 1741591349893, Thread 13957: XXXX 1741591349893, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349894 XXXX 1741591349894, Thread 13957: XXXX 1741591349894, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591349993 XXXX 1741591349993, Thread 13957: XXXX 1741591349993, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591349995 XXXX 1741591349995, Thread 13957: XXXX 1741591349995, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350095 XXXX 1741591350095, Thread 13957: XXXX 1741591350094, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350096 XXXX 1741591350096, Thread 13957: XXXX 1741591350096, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350196 XXXX 1741591350196, Thread 13957: XXXX 1741591350196, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350197 XXXX 1741591350197, Thread 13957: XXXX 1741591350197, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350297 XXXX 1741591350297, Thread 13957: XXXX 1741591350297, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350298 XXXX 1741591350298, Thread 13957: XXXX 1741591350298, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350398 XXXX 1741591350398, Thread 13957: XXXX 1741591350398, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350400 XXXX 1741591350400, Thread 13957: XXXX 1741591350400, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350501 XXXX 1741591350501, Thread 13957: XXXX 1741591350501, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350502 XXXX 1741591350502, Thread 13957: XXXX 1741591350502, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350602 XXXX 1741591350602, Thread 13957: XXXX 1741591350602, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350604 XXXX 1741591350604, Thread 13957: XXXX 1741591350604, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350704 XXXX 1741591350704, Thread 13957: XXXX 1741591350704, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350706 XXXX 1741591350706, Thread 13957: XXXX 1741591350706, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350805 XXXX 1741591350805, Thread 13957: XXXX 1741591350805, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350807 XXXX 1741591350807, Thread 13957: XXXX 1741591350807, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591350907 XXXX 1741591350907, Thread 13957: XXXX 1741591350907, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591350908 XXXX 1741591350908, Thread 13957: XXXX 1741591350908, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351008 XXXX 1741591351008, Thread 13957: XXXX 1741591351008, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351010 XXXX 1741591351010, Thread 13957: XXXX 1741591351010, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351110 XXXX 1741591351110, Thread 13957: XXXX 1741591351110, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351111 XXXX 1741591351111, Thread 13957: XXXX 1741591351111, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351210 XXXX 1741591351210, Thread 13957: XXXX 1741591351210, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351211 XXXX 1741591351211, Thread 13957: XXXX 1741591351211, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351311 XXXX 1741591351311, Thread 13957: XXXX 1741591351311, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351313 XXXX 1741591351313, Thread 13957: XXXX 1741591351313, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351413 XXXX 1741591351413, Thread 13957: XXXX 1741591351413, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351415 XXXX 1741591351415, Thread 13957: XXXX 1741591351415, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351513 XXXX 1741591351513, Thread 13957: XXXX 1741591351513, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351515 XXXX 1741591351515, Thread 13957: XXXX 1741591351515, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351615 XXXX 1741591351615, Thread 13957: XXXX 1741591351615, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351617 XXXX 1741591351617, Thread 13957: XXXX 1741591351617, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351716 XXXX 1741591351715, Thread 13957: XXXX 1741591351715, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351716 XXXX 1741591351716, Thread 13957: XXXX 1741591351716, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351815 XXXX 1741591351815, Thread 13957: XXXX 1741591351815, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351817 XXXX 1741591351817, Thread 13957: XXXX 1741591351817, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591351915 XXXX 1741591351915, Thread 13957: XXXX 1741591351915, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591351917 XXXX 1741591351917, Thread 13957: XXXX 1741591351917, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352017 XXXX 1741591352017, Thread 13957: XXXX 1741591352017, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352019 XXXX 1741591352019, Thread 13957: XXXX 1741591352019, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352118 XXXX 1741591352118, Thread 13957: XXXX 1741591352118, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352119 XXXX 1741591352119, Thread 13957: XXXX 1741591352119, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352218 XXXX 1741591352218, Thread 13957: XXXX 1741591352218, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352220 XXXX 1741591352220, Thread 13957: XXXX 1741591352220, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352320 XXXX 1741591352320, Thread 13957: XXXX 1741591352320, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352321 XXXX 1741591352321, Thread 13957: XXXX 1741591352321, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352422 XXXX 1741591352422, Thread 13957: XXXX 1741591352422, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352424 XXXX 1741591352424, Thread 13957: XXXX 1741591352424, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352522 XXXX 1741591352522, Thread 13957: XXXX 1741591352522, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352524 XXXX 1741591352524, Thread 13957: XXXX 1741591352524, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352623 XXXX 1741591352623, Thread 13957: XXXX 1741591352623, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352624 XXXX 1741591352624, Thread 13957: XXXX 1741591352624, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352726 XXXX 1741591352726, Thread 13957: XXXX 1741591352726, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352726 XXXX 1741591352726, Thread 13957: XXXX 1741591352726, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352825 XXXX 1741591352825, Thread 13957: XXXX 1741591352825, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352827 XXXX 1741591352827, Thread 13957: XXXX 1741591352827, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591352928 XXXX 1741591352928, Thread 13957: XXXX 1741591352928, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591352929 XXXX 1741591352929, Thread 13957: XXXX 1741591352929, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353028 XXXX 1741591353028, Thread 13957: XXXX 1741591353028, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353031 XXXX 1741591353031, Thread 13957: XXXX 1741591353031, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353130 XXXX 1741591353130, Thread 13957: XXXX 1741591353130, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353131 XXXX 1741591353131, Thread 13957: XXXX 1741591353131, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353230 XXXX 1741591353230, Thread 13957: XXXX 1741591353230, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353232 XXXX 1741591353232, Thread 13957: XXXX 1741591353232, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353332 XXXX 1741591353332, Thread 13957: XXXX 1741591353332, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353332 XXXX 1741591353332, Thread 13957: XXXX 1741591353332, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353434 XXXX 1741591353434, Thread 13957: XXXX 1741591353434, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353436 XXXX 1741591353436, Thread 13957: XXXX 1741591353436, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353534 XXXX 1741591353534, Thread 13957: XXXX 1741591353534, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353535 XXXX 1741591353535, Thread 13957: XXXX 1741591353535, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353634 XXXX 1741591353634, Thread 13957: XXXX 1741591353634, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353637 XXXX 1741591353637, Thread 13957: XXXX 1741591353637, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353735 XXXX 1741591353735, Thread 13957: XXXX 1741591353735, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353736 XXXX 1741591353736, Thread 13957: XXXX 1741591353736, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353836 XXXX 1741591353836, Thread 13957: XXXX 1741591353836, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353838 XXXX 1741591353838, Thread 13957: XXXX 1741591353838, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591353936 XXXX 1741591353936, Thread 13957: XXXX 1741591353936, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591353938 XXXX 1741591353938, Thread 13957: XXXX 1741591353938, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354037 XXXX 1741591354037, Thread 13957: XXXX 1741591354037, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354039 XXXX 1741591354039, Thread 13957: XXXX 1741591354039, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354139 XXXX 1741591354139, Thread 13957: XXXX 1741591354139, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354140 XXXX 1741591354140, Thread 13957: XXXX 1741591354140, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354241 XXXX 1741591354241, Thread 13957: XXXX 1741591354241, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354242 XXXX 1741591354242, Thread 13957: XXXX 1741591354242, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354342 XXXX 1741591354342, Thread 13957: XXXX 1741591354342, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354344 XXXX 1741591354344, Thread 13957: XXXX 1741591354344, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354443 XXXX 1741591354443, Thread 13957: XXXX 1741591354443, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354445 XXXX 1741591354445, Thread 13957: XXXX 1741591354445, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354545 XXXX 1741591354545, Thread 13957: XXXX 1741591354545, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354546 XXXX 1741591354546, Thread 13957: XXXX 1741591354546, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354644 XXXX 1741591354644, Thread 13957: XXXX 1741591354644, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354645 XXXX 1741591354645, Thread 13957: XXXX 1741591354645, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354744 XXXX 1741591354744, Thread 13957: XXXX 1741591354744, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354745 XXXX 1741591354745, Thread 13957: XXXX 1741591354745, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354845 XXXX 1741591354845, Thread 13957: XXXX 1741591354845, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354846 XXXX 1741591354846, Thread 13957: XXXX 1741591354846, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591354945 XXXX 1741591354945, Thread 13957: XXXX 1741591354945, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591354946 XXXX 1741591354946, Thread 13957: XXXX 1741591354946, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355046 XXXX 1741591355046, Thread 13957: XXXX 1741591355046, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355046 XXXX 1741591355046, Thread 13957: XXXX 1741591355046, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355149 XXXX 1741591355148, Thread 13957: XXXX 1741591355148, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355149 XXXX 1741591355149, Thread 13957: XXXX 1741591355149, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355248 XXXX 1741591355248, Thread 13957: XXXX 1741591355248, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355249 XXXX 1741591355249, Thread 13957: XXXX 1741591355249, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355349 XXXX 1741591355349, Thread 13957: XXXX 1741591355349, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355350 XXXX 1741591355350, Thread 13957: XXXX 1741591355350, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355449 XXXX 1741591355449, Thread 13957: XXXX 1741591355449, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355450 XXXX 1741591355450, Thread 13957: XXXX 1741591355450, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355550 XXXX 1741591355550, Thread 13957: XXXX 1741591355550, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355552 XXXX 1741591355552, Thread 13957: XXXX 1741591355552, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355651 XXXX 1741591355651, Thread 13957: XXXX 1741591355651, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355652 XXXX 1741591355652, Thread 13957: XXXX 1741591355652, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355752 XXXX 1741591355752, Thread 13957: XXXX 1741591355752, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355754 XXXX 1741591355754, Thread 13957: XXXX 1741591355754, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355853 XXXX 1741591355853, Thread 13957: XXXX 1741591355853, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355855 XXXX 1741591355855, Thread 13957: XXXX 1741591355855, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591355955 XXXX 1741591355955, Thread 13957: XXXX 1741591355955, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591355956 XXXX 1741591355956, Thread 13957: XXXX 1741591355956, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356056 XXXX 1741591356056, Thread 13957: XXXX 1741591356056, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356057 XXXX 1741591356057, Thread 13957: XXXX 1741591356057, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356155 XXXX 1741591356155, Thread 13957: XXXX 1741591356155, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356157 XXXX 1741591356157, Thread 13957: XXXX 1741591356157, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356256 XXXX 1741591356256, Thread 13957: XXXX 1741591356256, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356256 XXXX 1741591356256, Thread 13957: XXXX 1741591356256, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356356 XXXX 1741591356356, Thread 13957: XXXX 1741591356356, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356358 XXXX 1741591356358, Thread 13957: XXXX 1741591356358, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356458 XXXX 1741591356458, Thread 13957: XXXX 1741591356458, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356460 XXXX 1741591356460, Thread 13957: XXXX 1741591356460, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356558 XXXX 1741591356558, Thread 13957: XXXX 1741591356558, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356559 XXXX 1741591356559, Thread 13957: XXXX 1741591356559, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356659 XXXX 1741591356659, Thread 13957: XXXX 1741591356659, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356660 XXXX 1741591356660, Thread 13957: XXXX 1741591356660, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356761 XXXX 1741591356761, Thread 13957: XXXX 1741591356761, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356762 XXXX 1741591356762, Thread 13957: XXXX 1741591356762, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356861 XXXX 1741591356861, Thread 13957: XXXX 1741591356861, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356864 XXXX 1741591356864, Thread 13957: XXXX 1741591356864, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591356962 XXXX 1741591356962, Thread 13957: XXXX 1741591356962, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591356965 XXXX 1741591356965, Thread 13957: XXXX 1741591356965, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357064 XXXX 1741591357064, Thread 13957: XXXX 1741591357064, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357066 XXXX 1741591357066, Thread 13957: XXXX 1741591357066, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357165 XXXX 1741591357165, Thread 13957: XXXX 1741591357165, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357168 XXXX 1741591357168, Thread 13957: XXXX 1741591357168, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357267 XXXX 1741591357267, Thread 13957: XXXX 1741591357267, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357267 XXXX 1741591357267, Thread 13957: XXXX 1741591357267, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357367 XXXX 1741591357367, Thread 13957: XXXX 1741591357367, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357368 XXXX 1741591357368, Thread 13957: XXXX 1741591357368, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357469 XXXX 1741591357469, Thread 13957: XXXX 1741591357469, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357471 XXXX 1741591357471, Thread 13957: XXXX 1741591357471, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357570 XXXX 1741591357570, Thread 13957: XXXX 1741591357570, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357571 XXXX 1741591357571, Thread 13957: XXXX 1741591357571, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357671 XXXX 1741591357671, Thread 13957: XXXX 1741591357671, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357672 XXXX 1741591357672, Thread 13957: XXXX 1741591357672, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357772 XXXX 1741591357772, Thread 13957: XXXX 1741591357772, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357773 XXXX 1741591357773, Thread 13957: XXXX 1741591357773, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357874 XXXX 1741591357874, Thread 13957: XXXX 1741591357874, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357875 XXXX 1741591357875, Thread 13957: XXXX 1741591357875, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591357974 XXXX 1741591357974, Thread 13957: XXXX 1741591357974, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591357975 XXXX 1741591357975, Thread 13957: XXXX 1741591357975, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358075 XXXX 1741591358075, Thread 13957: XXXX 1741591358075, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358076 XXXX 1741591358076, Thread 13957: XXXX 1741591358076, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358176 XXXX 1741591358176, Thread 13957: XXXX 1741591358176, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358178 XXXX 1741591358178, Thread 13957: XXXX 1741591358178, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358277 XXXX 1741591358277, Thread 13957: XXXX 1741591358277, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358279 XXXX 1741591358279, Thread 13957: XXXX 1741591358279, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358379 XXXX 1741591358379, Thread 13957: XXXX 1741591358379, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358380 XXXX 1741591358380, Thread 13957: XXXX 1741591358380, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358480 XXXX 1741591358480, Thread 13957: XXXX 1741591358480, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358481 XXXX 1741591358481, Thread 13957: XXXX 1741591358481, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358581 XXXX 1741591358581, Thread 13957: XXXX 1741591358581, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358582 XXXX 1741591358582, Thread 13957: XXXX 1741591358582, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358683 XXXX 1741591358683, Thread 13957: XXXX 1741591358683, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358684 XXXX 1741591358684, Thread 13957: XXXX 1741591358684, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358782 XXXX 1741591358782, Thread 13957: XXXX 1741591358782, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358783 XXXX 1741591358783, Thread 13957: XXXX 1741591358783, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358882 XXXX 1741591358882, Thread 13957: XXXX 1741591358882, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358883 XXXX 1741591358883, Thread 13957: XXXX 1741591358883, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591358983 XXXX 1741591358983, Thread 13957: XXXX 1741591358983, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591358985 XXXX 1741591358985, Thread 13957: XXXX 1741591358985, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359085 XXXX 1741591359085, Thread 13957: XXXX 1741591359085, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359086 XXXX 1741591359086, Thread 13957: XXXX 1741591359086, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359187 XXXX 1741591359187, Thread 13957: XXXX 1741591359187, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359188 XXXX 1741591359188, Thread 13957: XXXX 1741591359188, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359288 XXXX 1741591359288, Thread 13957: XXXX 1741591359288, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359290 XXXX 1741591359290, Thread 13957: XXXX 1741591359290, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359389 XXXX 1741591359389, Thread 13957: XXXX 1741591359389, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359390 XXXX 1741591359390, Thread 13957: XXXX 1741591359390, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359490 XXXX 1741591359490, Thread 13957: XXXX 1741591359490, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359491 XXXX 1741591359491, Thread 13957: XXXX 1741591359491, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359591 XXXX 1741591359591, Thread 13957: XXXX 1741591359591, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359593 XXXX 1741591359593, Thread 13957: XXXX 1741591359593, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359692 XXXX 1741591359692, Thread 13957: XXXX 1741591359692, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359693 XXXX 1741591359693, Thread 13957: XXXX 1741591359693, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359794 XXXX 1741591359794, Thread 13957: XXXX 1741591359794, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359795 XXXX 1741591359795, Thread 13957: XXXX 1741591359795, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359894 XXXX 1741591359894, Thread 13957: XXXX 1741591359894, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359895 XXXX 1741591359895, Thread 13957: XXXX 1741591359895, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591359995 XXXX 1741591359995, Thread 13957: XXXX 1741591359995, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591359996 XXXX 1741591359996, Thread 13957: XXXX 1741591359996, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360095 XXXX 1741591360095, Thread 13957: XXXX 1741591360095, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360096 XXXX 1741591360096, Thread 13957: XXXX 1741591360096, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360196 XXXX 1741591360196, Thread 13957: XXXX 1741591360196, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360197 XXXX 1741591360197, Thread 13957: XXXX 1741591360197, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360296 XXXX 1741591360296, Thread 13957: XXXX 1741591360296, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360297 XXXX 1741591360297, Thread 13957: XXXX 1741591360297, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360397 XXXX 1741591360397, Thread 13957: XXXX 1741591360397, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360398 XXXX 1741591360398, Thread 13957: XXXX 1741591360398, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360497 XXXX 1741591360497, Thread 13957: XXXX 1741591360497, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360498 XXXX 1741591360498, Thread 13957: XXXX 1741591360498, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360598 XXXX 1741591360598, Thread 13957: XXXX 1741591360598, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360599 XXXX 1741591360599, Thread 13957: XXXX 1741591360599, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360700 XXXX 1741591360700, Thread 13957: XXXX 1741591360700, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360700 XXXX 1741591360700, Thread 13957: XXXX 1741591360700, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360800 XXXX 1741591360800, Thread 13957: XXXX 1741591360800, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360801 XXXX 1741591360801, Thread 13957: XXXX 1741591360801, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591360901 XXXX 1741591360901, Thread 13957: XXXX 1741591360901, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591360902 XXXX 1741591360902, Thread 13957: XXXX 1741591360902, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361002 XXXX 1741591361002, Thread 13957: XXXX 1741591361002, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361003 XXXX 1741591361003, Thread 13957: XXXX 1741591361003, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361103 XXXX 1741591361103, Thread 13957: XXXX 1741591361103, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361103 XXXX 1741591361103, Thread 13957: XXXX 1741591361103, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361204 XXXX 1741591361204, Thread 13957: XXXX 1741591361204, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361205 XXXX 1741591361205, Thread 13957: XXXX 1741591361205, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361306 XXXX 1741591361306, Thread 13957: XXXX 1741591361306, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361307 XXXX 1741591361307, Thread 13957: XXXX 1741591361307, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361406 XXXX 1741591361406, Thread 13957: XXXX 1741591361406, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361407 XXXX 1741591361407, Thread 13957: XXXX 1741591361407, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361507 XXXX 1741591361507, Thread 13957: XXXX 1741591361507, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361508 XXXX 1741591361508, Thread 13957: XXXX 1741591361508, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361609 XXXX 1741591361609, Thread 13957: XXXX 1741591361609, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361610 XXXX 1741591361610, Thread 13957: XXXX 1741591361610, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361709 XXXX 1741591361709, Thread 13957: XXXX 1741591361709, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361710 XXXX 1741591361710, Thread 13957: XXXX 1741591361710, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361810 XXXX 1741591361810, Thread 13957: XXXX 1741591361810, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361811 XXXX 1741591361811, Thread 13957: XXXX 1741591361811, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591361911 XXXX 1741591361911, Thread 13957: XXXX 1741591361911, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591361912 XXXX 1741591361912, Thread 13957: XXXX 1741591361912, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362012 XXXX 1741591362012, Thread 13957: XXXX 1741591362012, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362013 XXXX 1741591362013, Thread 13957: XXXX 1741591362013, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362123 XXXX 1741591362123, Thread 13957: XXXX 1741591362123, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362129 XXXX 1741591362129, Thread 13957: XXXX 1741591362129, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362228 XXXX 1741591362228, Thread 13957: XXXX 1741591362228, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362259 XXXX 1741591362259, Thread 13957: XXXX 1741591362259, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362329 XXXX 1741591362329, Thread 13957: XXXX 1741591362329, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362330 XXXX 1741591362330, Thread 13957: XXXX 1741591362330, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362430 XXXX 1741591362430, Thread 13957: XXXX 1741591362430, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362431 XXXX 1741591362431, Thread 13957: XXXX 1741591362431, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362554 XXXX 1741591362553, Thread 13957: XXXX 1741591362553, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362555 XXXX 1741591362555, Thread 13957: XXXX 1741591362555, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362652 XXXX 1741591362652, Thread 13957: XXXX 1741591362652, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362711 XXXX 1741591362711, Thread 13957: XXXX 1741591362711, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362754 XXXX 1741591362754, Thread 13957: XXXX 1741591362754, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362755 XXXX 1741591362755, Thread 13957: XXXX 1741591362755, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362856 XXXX 1741591362856, Thread 13957: XXXX 1741591362856, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362856 XXXX 1741591362856, Thread 13957: XXXX 1741591362856, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591362956 XXXX 1741591362956, Thread 13957: XXXX 1741591362956, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591362957 XXXX 1741591362957, Thread 13957: XXXX 1741591362957, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363057 XXXX 1741591363057, Thread 13957: XXXX 1741591363057, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363058 XXXX 1741591363058, Thread 13957: XXXX 1741591363058, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363157 XXXX 1741591363157, Thread 13957: XXXX 1741591363157, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363207 XXXX 1741591363207, Thread 13957: XXXX 1741591363207, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363258 XXXX 1741591363258, Thread 13957: XXXX 1741591363258, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363259 XXXX 1741591363259, Thread 13957: XXXX 1741591363259, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363360 XXXX 1741591363360, Thread 13957: XXXX 1741591363360, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363361 XXXX 1741591363361, Thread 13957: XXXX 1741591363361, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363461 XXXX 1741591363461, Thread 13957: XXXX 1741591363461, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363462 XXXX 1741591363462, Thread 13957: XXXX 1741591363462, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363561 XXXX 1741591363561, Thread 13957: XXXX 1741591363561, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363562 XXXX 1741591363562, Thread 13957: XXXX 1741591363562, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363662 XXXX 1741591363662, Thread 13957: XXXX 1741591363662, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363706 XXXX 1741591363706, Thread 13957: XXXX 1741591363706, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363763 XXXX 1741591363763, Thread 13957: XXXX 1741591363763, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363764 XXXX 1741591363764, Thread 13957: XXXX 1741591363764, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363864 XXXX 1741591363864, Thread 13957: XXXX 1741591363864, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363865 XXXX 1741591363865, Thread 13957: XXXX 1741591363865, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591363965 XXXX 1741591363965, Thread 13957: XXXX 1741591363965, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591363966 XXXX 1741591363966, Thread 13957: XXXX 1741591363966, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364066 XXXX 1741591364066, Thread 13957: XXXX 1741591364066, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364067 XXXX 1741591364067, Thread 13957: XXXX 1741591364067, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364167 XXXX 1741591364167, Thread 13957: XXXX 1741591364167, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364193 XXXX 1741591364193, Thread 13957: XXXX 1741591364193, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364268 XXXX 1741591364268, Thread 13957: XXXX 1741591364268, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364271 XXXX 1741591364271, Thread 13957: XXXX 1741591364271, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364369 XXXX 1741591364369, Thread 13957: XXXX 1741591364369, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364370 XXXX 1741591364370, Thread 13957: XXXX 1741591364370, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364469 XXXX 1741591364469, Thread 13957: XXXX 1741591364469, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364470 XXXX 1741591364470, Thread 13957: XXXX 1741591364470, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364570 XXXX 1741591364570, Thread 13957: XXXX 1741591364570, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364571 XXXX 1741591364571, Thread 13957: XXXX 1741591364571, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364670 XXXX 1741591364670, Thread 13957: XXXX 1741591364670, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364671 XXXX 1741591364671, Thread 13957: XXXX 1741591364671, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364772 XXXX 1741591364772, Thread 13957: XXXX 1741591364772, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364773 XXXX 1741591364773, Thread 13957: XXXX 1741591364773, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364872 XXXX 1741591364872, Thread 13957: XXXX 1741591364872, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364873 XXXX 1741591364873, Thread 13957: XXXX 1741591364873, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591364973 XXXX 1741591364973, Thread 13957: XXXX 1741591364973, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591364974 XXXX 1741591364974, Thread 13957: XXXX 1741591364974, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365074 XXXX 1741591365074, Thread 13957: XXXX 1741591365074, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365075 XXXX 1741591365075, Thread 13957: XXXX 1741591365075, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365175 XXXX 1741591365175, Thread 13957: XXXX 1741591365175, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365176 XXXX 1741591365176, Thread 13957: XXXX 1741591365176, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365275 XXXX 1741591365275, Thread 13957: XXXX 1741591365275, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365276 XXXX 1741591365276, Thread 13957: XXXX 1741591365276, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365376 XXXX 1741591365376, Thread 13957: XXXX 1741591365376, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365378 XXXX 1741591365378, Thread 13957: XXXX 1741591365378, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365477 XXXX 1741591365477, Thread 13957: XXXX 1741591365477, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365479 XXXX 1741591365479, Thread 13957: XXXX 1741591365479, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365577 XXXX 1741591365577, Thread 13957: XXXX 1741591365577, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365579 XXXX 1741591365579, Thread 13957: XXXX 1741591365579, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365679 XXXX 1741591365679, Thread 13957: XXXX 1741591365679, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365680 XXXX 1741591365680, Thread 13957: XXXX 1741591365680, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365780 XXXX 1741591365780, Thread 13957: XXXX 1741591365780, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365782 XXXX 1741591365782, Thread 13957: XXXX 1741591365782, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365881 XXXX 1741591365881, Thread 13957: XXXX 1741591365881, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365882 XXXX 1741591365882, Thread 13957: XXXX 1741591365882, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591365982 XXXX 1741591365982, Thread 13957: XXXX 1741591365982, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591365984 XXXX 1741591365984, Thread 13957: XXXX 1741591365984, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366083 XXXX 1741591366083, Thread 13957: XXXX 1741591366083, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366084 XXXX 1741591366084, Thread 13957: XXXX 1741591366084, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366184 XXXX 1741591366184, Thread 13957: XXXX 1741591366184, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366185 XXXX 1741591366185, Thread 13957: XXXX 1741591366185, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366286 XXXX 1741591366286, Thread 13957: XXXX 1741591366286, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366287 XXXX 1741591366287, Thread 13957: XXXX 1741591366287, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366385 XXXX 1741591366385, Thread 13957: XXXX 1741591366385, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366386 XXXX 1741591366386, Thread 13957: XXXX 1741591366386, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366486 XXXX 1741591366486, Thread 13957: XXXX 1741591366486, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366487 XXXX 1741591366487, Thread 13957: XXXX 1741591366487, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366587 XXXX 1741591366587, Thread 13957: XXXX 1741591366587, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366588 XXXX 1741591366588, Thread 13957: XXXX 1741591366588, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366688 XXXX 1741591366688, Thread 13957: XXXX 1741591366688, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366689 XXXX 1741591366689, Thread 13957: XXXX 1741591366689, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366790 XXXX 1741591366790, Thread 13957: XXXX 1741591366790, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366791 XXXX 1741591366791, Thread 13957: XXXX 1741591366791, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366890 XXXX 1741591366890, Thread 13957: XXXX 1741591366890, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366891 XXXX 1741591366891, Thread 13957: XXXX 1741591366891, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591366992 XXXX 1741591366992, Thread 13957: XXXX 1741591366992, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591366993 XXXX 1741591366993, Thread 13957: XXXX 1741591366993, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367092 XXXX 1741591367092, Thread 13957: XXXX 1741591367092, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367093 XXXX 1741591367093, Thread 13957: XXXX 1741591367093, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367221 XXXX 1741591367221, Thread 13957: XXXX 1741591367221, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367222 XXXX 1741591367222, Thread 13957: XXXX 1741591367222, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367323 XXXX 1741591367323, Thread 13957: XXXX 1741591367323, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367325 XXXX 1741591367325, Thread 13957: XXXX 1741591367325, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367423 XXXX 1741591367423, Thread 13957: XXXX 1741591367423, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367424 XXXX 1741591367424, Thread 13957: XXXX 1741591367424, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367525 XXXX 1741591367525, Thread 13957: XXXX 1741591367525, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367525 XXXX 1741591367525, Thread 13957: XXXX 1741591367525, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367627 XXXX 1741591367627, Thread 13957: XXXX 1741591367627, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367628 XXXX 1741591367628, Thread 13957: XXXX 1741591367628, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367727 XXXX 1741591367727, Thread 13957: XXXX 1741591367727, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367728 XXXX 1741591367728, Thread 13957: XXXX 1741591367728, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367828 XXXX 1741591367828, Thread 13957: XXXX 1741591367828, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367829 XXXX 1741591367829, Thread 13957: XXXX 1741591367829, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591367929 XXXX 1741591367929, Thread 13957: XXXX 1741591367929, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591367930 XXXX 1741591367930, Thread 13957: XXXX 1741591367930, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591368032 XXXX 1741591368032, Thread 13957: XXXX 1741591368032, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591368033 XXXX 1741591368033, Thread 13957: XXXX 1741591368033, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591368134 XXXX 1741591368134, Thread 13957: XXXX 1741591368134, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591368135 XXXX 1741591368135, Thread 13957: XXXX 1741591368135, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591368235 XXXX 1741591368235, Thread 13957: XXXX 1741591368235, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591368235 XXXX 1741591368235, Thread 13957: XXXX 1741591368235, Exiting Thread 13957: Commands::runScriptBasic  
+13957 1741591556240 XXXX 1741591556240, Thread 13957: XXXX 1741591556240, Entering Thread 13957: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+13957 1741591556264 XXXX 1741591556264, Thread 13957: com.Send returned false 
+13957 1741591556280 XXXX 1741591556280, Thread 13957: transfer: exception after writeHeaderAndGetResult null 
+13957 1741591556280 XXXX 1741591556280, Thread 13957: XXXX 1741591556280, Entering Thread 13957: ToolCommUsb::recoverFromProtocolError, type = NO_SCRIPT  
+13957 1741591556284 XXXX 1741591556284, Thread 13957: Send Abort Script Engine Command 
+13957 1741591556284 XXXX 1741591556284, Thread 13957: XXXX 1741591556284, Entering Thread 13957: ToolCommUsb::killScriptEngine  
+13957 1741591556290 XXXX 1741591556290, Thread 13957: com.Send returned false 
+13957 1741591556290 XXXX 1741591556290, Thread 13957: Failed sending Abort Script Engine Command. Set nuclear option = true 
+13957 1741591556290 XXXX 1741591556290, Thread 13957: About to nuke 
+13957 1741591556290 XXXX 1741591556290, Thread 13957: XXXX 1741591556290, Entering Thread 13957: ToolCommUsb::nuclearOption  
+13957 1741591556292 XXXX 1741591556292, Thread 13957: com.Send returned false 

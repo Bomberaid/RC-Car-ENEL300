@@ -1,0 +1,1042 @@
+5263 1745557087080 XXXX 1745557087080, Thread 5263: XXXX 1745557087080, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087081 XXXX 1745557087081, Thread 5263: XXXX 1745557087081, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087180 XXXX 1745557087180, Thread 5263: XXXX 1745557087180, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087183 XXXX 1745557087183, Thread 5263: XXXX 1745557087183, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087280 XXXX 1745557087280, Thread 5263: XXXX 1745557087280, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087282 XXXX 1745557087282, Thread 5263: XXXX 1745557087282, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087380 XXXX 1745557087380, Thread 5263: XXXX 1745557087380, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087381 XXXX 1745557087381, Thread 5263: XXXX 1745557087381, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087482 XXXX 1745557087482, Thread 5263: XXXX 1745557087482, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087484 XXXX 1745557087484, Thread 5263: XXXX 1745557087484, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087583 XXXX 1745557087583, Thread 5263: XXXX 1745557087583, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087585 XXXX 1745557087585, Thread 5263: XXXX 1745557087585, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087682 XXXX 1745557087682, Thread 5263: XXXX 1745557087682, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087683 XXXX 1745557087683, Thread 5263: XXXX 1745557087683, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087784 XXXX 1745557087784, Thread 5263: XXXX 1745557087784, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087785 XXXX 1745557087785, Thread 5263: XXXX 1745557087785, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087884 XXXX 1745557087884, Thread 5263: XXXX 1745557087884, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087885 XXXX 1745557087885, Thread 5263: XXXX 1745557087885, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557087986 XXXX 1745557087986, Thread 5263: XXXX 1745557087986, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557087988 XXXX 1745557087988, Thread 5263: XXXX 1745557087988, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088087 XXXX 1745557088087, Thread 5263: XXXX 1745557088087, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088089 XXXX 1745557088089, Thread 5263: XXXX 1745557088089, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088187 XXXX 1745557088187, Thread 5263: XXXX 1745557088187, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088189 XXXX 1745557088189, Thread 5263: XXXX 1745557088189, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088287 XXXX 1745557088287, Thread 5263: XXXX 1745557088287, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088288 XXXX 1745557088288, Thread 5263: XXXX 1745557088288, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088389 XXXX 1745557088389, Thread 5263: XXXX 1745557088389, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088391 XXXX 1745557088391, Thread 5263: XXXX 1745557088391, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088490 XXXX 1745557088490, Thread 5263: XXXX 1745557088490, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088492 XXXX 1745557088492, Thread 5263: XXXX 1745557088492, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088592 XXXX 1745557088592, Thread 5263: XXXX 1745557088592, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088593 XXXX 1745557088593, Thread 5263: XXXX 1745557088593, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088693 XXXX 1745557088693, Thread 5263: XXXX 1745557088693, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088695 XXXX 1745557088695, Thread 5263: XXXX 1745557088695, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088794 XXXX 1745557088794, Thread 5263: XXXX 1745557088794, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088796 XXXX 1745557088796, Thread 5263: XXXX 1745557088796, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088895 XXXX 1745557088895, Thread 5263: XXXX 1745557088895, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088897 XXXX 1745557088897, Thread 5263: XXXX 1745557088897, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557088996 XXXX 1745557088996, Thread 5263: XXXX 1745557088996, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557088998 XXXX 1745557088998, Thread 5263: XXXX 1745557088998, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089096 XXXX 1745557089096, Thread 5263: XXXX 1745557089096, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089097 XXXX 1745557089097, Thread 5263: XXXX 1745557089097, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089198 XXXX 1745557089198, Thread 5263: XXXX 1745557089198, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089200 XXXX 1745557089200, Thread 5263: XXXX 1745557089200, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089298 XXXX 1745557089298, Thread 5263: XXXX 1745557089298, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089299 XXXX 1745557089299, Thread 5263: XXXX 1745557089299, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089399 XXXX 1745557089399, Thread 5263: XXXX 1745557089399, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089400 XXXX 1745557089400, Thread 5263: XXXX 1745557089400, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089500 XXXX 1745557089500, Thread 5263: XXXX 1745557089500, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089502 XXXX 1745557089502, Thread 5263: XXXX 1745557089502, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089600 XXXX 1745557089600, Thread 5263: XXXX 1745557089600, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089602 XXXX 1745557089602, Thread 5263: XXXX 1745557089602, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089701 XXXX 1745557089701, Thread 5263: XXXX 1745557089701, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089703 XXXX 1745557089703, Thread 5263: XXXX 1745557089703, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089802 XXXX 1745557089802, Thread 5263: XXXX 1745557089802, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089803 XXXX 1745557089803, Thread 5263: XXXX 1745557089803, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557089904 XXXX 1745557089904, Thread 5263: XXXX 1745557089904, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557089906 XXXX 1745557089906, Thread 5263: XXXX 1745557089906, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090006 XXXX 1745557090006, Thread 5263: XXXX 1745557090006, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090008 XXXX 1745557090008, Thread 5263: XXXX 1745557090008, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090107 XXXX 1745557090107, Thread 5263: XXXX 1745557090107, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090107 XXXX 1745557090107, Thread 5263: XXXX 1745557090107, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090208 XXXX 1745557090208, Thread 5263: XXXX 1745557090208, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090210 XXXX 1745557090210, Thread 5263: XXXX 1745557090210, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090309 XXXX 1745557090309, Thread 5263: XXXX 1745557090309, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090311 XXXX 1745557090311, Thread 5263: XXXX 1745557090311, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090409 XXXX 1745557090409, Thread 5263: XXXX 1745557090409, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090410 XXXX 1745557090410, Thread 5263: XXXX 1745557090410, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090510 XXXX 1745557090510, Thread 5263: XXXX 1745557090510, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090512 XXXX 1745557090512, Thread 5263: XXXX 1745557090512, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090610 XXXX 1745557090610, Thread 5263: XXXX 1745557090610, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090611 XXXX 1745557090611, Thread 5263: XXXX 1745557090611, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090711 XXXX 1745557090711, Thread 5263: XXXX 1745557090711, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090713 XXXX 1745557090712, Thread 5263: XXXX 1745557090712, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090812 XXXX 1745557090812, Thread 5263: XXXX 1745557090812, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090813 XXXX 1745557090813, Thread 5263: XXXX 1745557090813, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557090912 XXXX 1745557090912, Thread 5263: XXXX 1745557090912, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557090914 XXXX 1745557090914, Thread 5263: XXXX 1745557090914, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091012 XXXX 1745557091012, Thread 5263: XXXX 1745557091012, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091014 XXXX 1745557091014, Thread 5263: XXXX 1745557091014, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091112 XXXX 1745557091112, Thread 5263: XXXX 1745557091112, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091112 XXXX 1745557091112, Thread 5263: XXXX 1745557091112, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091213 XXXX 1745557091213, Thread 5263: XXXX 1745557091213, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091215 XXXX 1745557091215, Thread 5263: XXXX 1745557091215, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091314 XXXX 1745557091314, Thread 5263: XXXX 1745557091314, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091316 XXXX 1745557091316, Thread 5263: XXXX 1745557091316, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091414 XXXX 1745557091414, Thread 5263: XXXX 1745557091414, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091415 XXXX 1745557091415, Thread 5263: XXXX 1745557091415, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091515 XXXX 1745557091515, Thread 5263: XXXX 1745557091515, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091518 XXXX 1745557091518, Thread 5263: XXXX 1745557091518, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091615 XXXX 1745557091615, Thread 5263: XXXX 1745557091615, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091617 XXXX 1745557091617, Thread 5263: XXXX 1745557091617, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091715 XXXX 1745557091715, Thread 5263: XXXX 1745557091715, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091717 XXXX 1745557091717, Thread 5263: XXXX 1745557091717, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091815 XXXX 1745557091815, Thread 5263: XXXX 1745557091815, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091817 XXXX 1745557091817, Thread 5263: XXXX 1745557091817, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557091915 XXXX 1745557091915, Thread 5263: XXXX 1745557091915, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557091917 XXXX 1745557091917, Thread 5263: XXXX 1745557091917, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092016 XXXX 1745557092016, Thread 5263: XXXX 1745557092016, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092017 XXXX 1745557092017, Thread 5263: XXXX 1745557092017, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092116 XXXX 1745557092116, Thread 5263: XXXX 1745557092116, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092118 XXXX 1745557092118, Thread 5263: XXXX 1745557092118, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092217 XXXX 1745557092217, Thread 5263: XXXX 1745557092217, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092219 XXXX 1745557092219, Thread 5263: XXXX 1745557092219, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092317 XXXX 1745557092317, Thread 5263: XXXX 1745557092317, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092319 XXXX 1745557092319, Thread 5263: XXXX 1745557092319, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092418 XXXX 1745557092418, Thread 5263: XXXX 1745557092418, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092420 XXXX 1745557092420, Thread 5263: XXXX 1745557092420, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092518 XXXX 1745557092518, Thread 5263: XXXX 1745557092518, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092520 XXXX 1745557092520, Thread 5263: XXXX 1745557092520, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092618 XXXX 1745557092618, Thread 5263: XXXX 1745557092618, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092620 XXXX 1745557092620, Thread 5263: XXXX 1745557092620, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092718 XXXX 1745557092718, Thread 5263: XXXX 1745557092718, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092719 XXXX 1745557092719, Thread 5263: XXXX 1745557092719, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092819 XXXX 1745557092819, Thread 5263: XXXX 1745557092819, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092821 XXXX 1745557092821, Thread 5263: XXXX 1745557092821, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557092920 XXXX 1745557092920, Thread 5263: XXXX 1745557092920, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557092920 XXXX 1745557092920, Thread 5263: XXXX 1745557092920, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093020 XXXX 1745557093020, Thread 5263: XXXX 1745557093020, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093022 XXXX 1745557093022, Thread 5263: XXXX 1745557093022, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093121 XXXX 1745557093121, Thread 5263: XXXX 1745557093121, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093122 XXXX 1745557093122, Thread 5263: XXXX 1745557093122, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093221 XXXX 1745557093221, Thread 5263: XXXX 1745557093221, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093222 XXXX 1745557093222, Thread 5263: XXXX 1745557093222, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093322 XXXX 1745557093322, Thread 5263: XXXX 1745557093322, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093323 XXXX 1745557093323, Thread 5263: XXXX 1745557093323, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093422 XXXX 1745557093422, Thread 5263: XXXX 1745557093422, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093424 XXXX 1745557093424, Thread 5263: XXXX 1745557093424, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093522 XXXX 1745557093522, Thread 5263: XXXX 1745557093522, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093524 XXXX 1745557093524, Thread 5263: XXXX 1745557093524, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093622 XXXX 1745557093622, Thread 5263: XXXX 1745557093622, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093624 XXXX 1745557093624, Thread 5263: XXXX 1745557093624, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093724 XXXX 1745557093724, Thread 5263: XXXX 1745557093724, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093726 XXXX 1745557093726, Thread 5263: XXXX 1745557093726, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093825 XXXX 1745557093825, Thread 5263: XXXX 1745557093825, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093825 XXXX 1745557093825, Thread 5263: XXXX 1745557093825, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557093925 XXXX 1745557093925, Thread 5263: XXXX 1745557093925, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557093928 XXXX 1745557093928, Thread 5263: XXXX 1745557093928, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094027 XXXX 1745557094027, Thread 5263: XXXX 1745557094027, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094029 XXXX 1745557094029, Thread 5263: XXXX 1745557094029, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094126 XXXX 1745557094126, Thread 5263: XXXX 1745557094126, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094127 XXXX 1745557094127, Thread 5263: XXXX 1745557094127, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094228 XXXX 1745557094228, Thread 5263: XXXX 1745557094228, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094230 XXXX 1745557094230, Thread 5263: XXXX 1745557094230, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094329 XXXX 1745557094329, Thread 5263: XXXX 1745557094329, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094330 XXXX 1745557094330, Thread 5263: XXXX 1745557094330, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094428 XXXX 1745557094428, Thread 5263: XXXX 1745557094428, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094429 XXXX 1745557094429, Thread 5263: XXXX 1745557094429, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094529 XXXX 1745557094529, Thread 5263: XXXX 1745557094529, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094531 XXXX 1745557094531, Thread 5263: XXXX 1745557094531, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094631 XXXX 1745557094631, Thread 5263: XXXX 1745557094631, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094632 XXXX 1745557094632, Thread 5263: XXXX 1745557094632, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094733 XXXX 1745557094733, Thread 5263: XXXX 1745557094733, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094735 XXXX 1745557094735, Thread 5263: XXXX 1745557094735, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094834 XXXX 1745557094834, Thread 5263: XXXX 1745557094834, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094835 XXXX 1745557094835, Thread 5263: XXXX 1745557094835, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557094934 XXXX 1745557094934, Thread 5263: XXXX 1745557094934, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557094936 XXXX 1745557094936, Thread 5263: XXXX 1745557094936, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095034 XXXX 1745557095034, Thread 5263: XXXX 1745557095034, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095036 XXXX 1745557095036, Thread 5263: XXXX 1745557095036, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095134 XXXX 1745557095134, Thread 5263: XXXX 1745557095134, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095137 XXXX 1745557095137, Thread 5263: XXXX 1745557095137, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095234 XXXX 1745557095234, Thread 5263: XXXX 1745557095234, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095236 XXXX 1745557095236, Thread 5263: XXXX 1745557095236, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095335 XXXX 1745557095335, Thread 5263: XXXX 1745557095335, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095336 XXXX 1745557095336, Thread 5263: XXXX 1745557095336, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095437 XXXX 1745557095437, Thread 5263: XXXX 1745557095436, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095438 XXXX 1745557095438, Thread 5263: XXXX 1745557095438, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095539 XXXX 1745557095539, Thread 5263: XXXX 1745557095539, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095540 XXXX 1745557095540, Thread 5263: XXXX 1745557095540, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095639 XXXX 1745557095639, Thread 5263: XXXX 1745557095639, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095641 XXXX 1745557095641, Thread 5263: XXXX 1745557095641, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095740 XXXX 1745557095740, Thread 5263: XXXX 1745557095740, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095741 XXXX 1745557095741, Thread 5263: XXXX 1745557095741, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095840 XXXX 1745557095840, Thread 5263: XXXX 1745557095840, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095842 XXXX 1745557095842, Thread 5263: XXXX 1745557095842, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557095942 XXXX 1745557095942, Thread 5263: XXXX 1745557095942, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557095944 XXXX 1745557095944, Thread 5263: XXXX 1745557095944, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096043 XXXX 1745557096043, Thread 5263: XXXX 1745557096043, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096044 XXXX 1745557096044, Thread 5263: XXXX 1745557096044, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096143 XXXX 1745557096143, Thread 5263: XXXX 1745557096143, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096145 XXXX 1745557096145, Thread 5263: XXXX 1745557096145, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096243 XXXX 1745557096243, Thread 5263: XXXX 1745557096243, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096245 XXXX 1745557096245, Thread 5263: XXXX 1745557096245, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096344 XXXX 1745557096344, Thread 5263: XXXX 1745557096344, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096346 XXXX 1745557096346, Thread 5263: XXXX 1745557096346, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096446 XXXX 1745557096446, Thread 5263: XXXX 1745557096446, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096446 XXXX 1745557096446, Thread 5263: XXXX 1745557096446, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096545 XXXX 1745557096545, Thread 5263: XXXX 1745557096545, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096547 XXXX 1745557096547, Thread 5263: XXXX 1745557096547, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096646 XXXX 1745557096646, Thread 5263: XXXX 1745557096646, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096648 XXXX 1745557096648, Thread 5263: XXXX 1745557096648, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096746 XXXX 1745557096746, Thread 5263: XXXX 1745557096746, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096748 XXXX 1745557096748, Thread 5263: XXXX 1745557096748, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096846 XXXX 1745557096846, Thread 5263: XXXX 1745557096846, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096847 XXXX 1745557096847, Thread 5263: XXXX 1745557096847, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557096947 XXXX 1745557096947, Thread 5263: XXXX 1745557096947, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557096948 XXXX 1745557096948, Thread 5263: XXXX 1745557096948, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097048 XXXX 1745557097048, Thread 5263: XXXX 1745557097048, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097049 XXXX 1745557097049, Thread 5263: XXXX 1745557097049, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097147 XXXX 1745557097147, Thread 5263: XXXX 1745557097147, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097149 XXXX 1745557097149, Thread 5263: XXXX 1745557097149, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097247 XXXX 1745557097247, Thread 5263: XXXX 1745557097247, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097249 XXXX 1745557097249, Thread 5263: XXXX 1745557097249, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097348 XXXX 1745557097348, Thread 5263: XXXX 1745557097348, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097350 XXXX 1745557097350, Thread 5263: XXXX 1745557097350, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097449 XXXX 1745557097449, Thread 5263: XXXX 1745557097449, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097450 XXXX 1745557097450, Thread 5263: XXXX 1745557097450, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097550 XXXX 1745557097550, Thread 5263: XXXX 1745557097549, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097551 XXXX 1745557097551, Thread 5263: XXXX 1745557097551, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097650 XXXX 1745557097650, Thread 5263: XXXX 1745557097650, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097651 XXXX 1745557097651, Thread 5263: XXXX 1745557097651, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097750 XXXX 1745557097750, Thread 5263: XXXX 1745557097750, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097751 XXXX 1745557097751, Thread 5263: XXXX 1745557097751, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097852 XXXX 1745557097852, Thread 5263: XXXX 1745557097852, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097853 XXXX 1745557097853, Thread 5263: XXXX 1745557097853, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557097953 XXXX 1745557097953, Thread 5263: XXXX 1745557097953, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557097954 XXXX 1745557097954, Thread 5263: XXXX 1745557097954, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098055 XXXX 1745557098055, Thread 5263: XXXX 1745557098055, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098057 XXXX 1745557098057, Thread 5263: XXXX 1745557098057, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098156 XXXX 1745557098156, Thread 5263: XXXX 1745557098156, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098157 XXXX 1745557098157, Thread 5263: XXXX 1745557098157, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098257 XXXX 1745557098257, Thread 5263: XXXX 1745557098257, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098259 XXXX 1745557098259, Thread 5263: XXXX 1745557098259, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098359 XXXX 1745557098359, Thread 5263: XXXX 1745557098359, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098360 XXXX 1745557098360, Thread 5263: XXXX 1745557098360, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098459 XXXX 1745557098459, Thread 5263: XXXX 1745557098459, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098461 XXXX 1745557098461, Thread 5263: XXXX 1745557098461, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098559 XXXX 1745557098559, Thread 5263: XXXX 1745557098559, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098560 XXXX 1745557098560, Thread 5263: XXXX 1745557098560, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098660 XXXX 1745557098660, Thread 5263: XXXX 1745557098660, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098661 XXXX 1745557098661, Thread 5263: XXXX 1745557098661, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098762 XXXX 1745557098762, Thread 5263: XXXX 1745557098762, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557098764 XXXX 1745557098764, Thread 5263: XXXX 1745557098764, Exiting Thread 5263: Commands::runScriptBasic  
+5263 1745557098863 XXXX 1745557098863, Thread 5263: XXXX 1745557098863, Entering Thread 5263: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+5263 1745557099066 XXXX 1745557099066, Thread 5263: Type = runScript, Script name = GetHaltStatus, Status = 0xe19
+ 
+5159 1745557100072 GEN4_CONNECT_DIAGNOSTICS:MPLABCommTool is null
+
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:EndDebugSession
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+5159 1745557100072 XXXX 1745557100072, Thread 5159: XXXX 1745557100072, Entering Thread 5159: Commands::runScriptBasic, script name = ExitDebugMode, timeOut = -1 ms  
+5159 1745557100072 XXXX 1745557100072, Thread 5159: XXXX 1745557100072, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:EndDebugSession
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 none
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetFirmwareInfo
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+5159 1745557100072 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+5159 1745557100080 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetFirmwareInfo
+5159 1745557100080 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+5159 1745557100080 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: Values:
+5159 1745557100080 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: boot = false, bootVer = 01.01.55, apVer = 02.01.06, fpgaVer = ff.ff.ff, scriptVer = 00.06.71, macAddress = 0495583577150514855485051485154, devID = a1020e01, devID1 = 1, devSN0 = ffffffff, devSN1 = ffffffff, serialNumber = BUR210383667, appCommitID = null, scriptCommitID = 74cdf38a4d, PCB_ID = 1
+5159 1745557100080 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+5159 1745557100081 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:SetPowerInfo
+5159 1745557100081 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+5159 1745557100081 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 PowerInfo: Values:
+5159 1745557100081 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 PowerInfo: shotDownSystem = false, isToolPower = false, voltage = 3.300000, useVppFirst = false, useLowVoltageProgramming = true, useMaintainActivePower = false
+5159 1745557100081 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+5159 1745557100081 XXXX 1745557100081, Thread 5159: XXXX 1745557100081, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0x39, ...  
+5159 1745557100082 XXXX 1745557100082, Thread 5159: XXXX 1745557100082, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100082 XXXX 1745557100082, Thread 5159: XXXX 1745557100082, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0x46, ...  
+5159 1745557100083 XXXX 1745557100083, Thread 5159: XXXX 1745557100083, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100083 XXXX 1745557100083, Thread 5159: XXXX 1745557100083, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0x44, ...  
+5159 1745557100084 XXXX 1745557100084, Thread 5159: XXXX 1745557100084, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100084 XXXX 1745557100084, Thread 5159: XXXX 1745557100084, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0xef, ...  
+5159 1745557100085 XXXX 1745557100085, Thread 5159: XXXX 1745557100085, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100085 XXXX 1745557100085, Thread 5159: XXXX 1745557100085, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0x40, ...  
+5159 1745557100086 XXXX 1745557100086, Thread 5159: XXXX 1745557100086, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100086 XXXX 1745557100086, Thread 5159: XXXX 1745557100086, Entering Thread 5159: Commands::runScriptBasic with script contents. contents[0] = 0x47, ...  
+5159 1745557100087 XXXX 1745557100087, Thread 5159: XXXX 1745557100087, Exiting Thread 5159: Commands::runScriptBasic  
+5159 1745557100087 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:SetPowerInfo
+5159 1745557100087 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+5159 1745557100087 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 none
+5159 1745557100087 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+5159 1745557100087 GEN4_CONNECT_DIAGNOSTICS:Removing plug and play observer com.microchip.mplab.mdbcore.RI4Tool.RI4ToolBase$RI4PlugNPlayObserver@3b71e682
+5159 1745557100087 GEN4_CONNECT_DIAGNOSTICS:Begin PlugNPlayObservers list dump:
+5159 1745557100087 GEN4_CONNECT_DIAGNOSTICS:End PlugNPlayObservers list dump:
+5159 1745557100137 GEN4_CONNECT_DIAGNOSTICS:Calling RIDbgToolCom.Disconnect
+5159 1745557100137 GEN4_CONNECT_DIAGNOSTICS:Calling MPLABCommTool.Detach to remove tool from plug and play list
+5159 1745557100137 GEN4_CONNECT_DIAGNOSTICS:Calling RIDbgToolCom.DisconnectFromMPlabComm
+5159 1745557100137 GEN4_CONNECT_DIAGNOSTICS:Calling MPLABCommTool.Disconnect
+6194 1745557606737 GEN4_CONNECT_DIAGNOSTICS:MPLABCommTool is NOT null
+6194 1745557606737 GEN4_CONNECT_DIAGNOSTICS:AttachedToolPID = 9018, AttachedToolVID = 4d8
+6194 1745557606737 GEN4_CONNECT_DIAGNOSTICS:transport type = USB
+6194 1745557606737 GEN4_CONNECT_DIAGNOSTICS:AttachedToolPID = 9018, AttachedToolVID = 4d8
+6194 1745557606741 com.microchip.mplab.mdbcore.RealICETool.RIDbgToolCom
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:Before MPLABCommTool.Connect()
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:After MPLABCommTool.Connect()
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:MPLABCommTool.Connect() returned MPLABCOMM_NO_ERROR
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:Attaching to MPLABCommTool plugnplay
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:Adding new plug and play observer com.microchip.mplab.mdbcore.RI4Tool.RI4ToolBase$RI4PlugNPlayObserver@7c5ea98c
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:Begin PlugNPlayObservers list dump:
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:com.microchip.mplab.mdbcore.RI4Tool.RI4ToolBase$RI4PlugNPlayObserver@7c5ea98c
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:End PlugNPlayObservers list dump:
+6194 1745557606741 GEN4_CONNECT_DIAGNOSTICS:Registering for alternate PNP notifications. CommPnPCriteria.cPIDList = [9019, 901c, 2180], CommPnPCriteria.cSerialNumber = bur210383667
+
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:init
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: Values:
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: pcAddress = 7fffffffffffffff, Vpp = 5.00, useRowEraseIfVoltageIsLow = false, voltageBelowWhichUseRowErase = 0.00, deviceName = AVR128DB28, programmerType = AVR
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: MemInfo values:
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = ffff, exists = true, startAddr = 00000000, endAddr = 0001ffff, rowSize = 0200, rowEraseSize = 0200, addrInc = 0001, widthProgram = 0001
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 00ff, exists = true, startAddr = 00821050, endAddr = 00831043, rowSize = 0001, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 00ff, exists = true, startAddr = 00001400, endAddr = 000015ff, rowSize = 0001, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 00ff, exists = true, startAddr = 00001080, endAddr = 0000109f, rowSize = 0020, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0200, addrInc = 0000, widthProgram = 0000
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606839 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 7fffffff, exists = true, startAddr = 00001100, endAddr = 0000117f, rowSize = 0001, rowEraseSize = 0000, addrInc = 0001, widthProgram = 0001
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 DeviceInfo: mask = 0000, exists = false, startAddr = 00000000, endAddr = 00000000, rowSize = 0000, rowEraseSize = 0000, addrInc = 0000, widthProgram = 0000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 CfgRequiredBitsMask Values:
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001100, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001101, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001102, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001104, Mask = 0000ffff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001106, Mask = 0000ffff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001110, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001111, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001112, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001113, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001114, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001115, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001116, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001117, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001118, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00001119, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111a, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111b, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111c, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111d, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111e, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 0000111f, Mask = 00000000
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821050, Mask = 000000ff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821051, Mask = 000000ff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821052, Mask = 00000007
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821055, Mask = 000000ed
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821056, Mask = 0000001f
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821057, Mask = 000000ff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00821058, Mask = 000000ff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Address = 00831040, Mask = ffffffff
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 BasicInfo: Values:
+6194 1745557606840 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:init
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 none
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 RI4DebugInterface
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 com.microchip.mplab.libs.RI4ToolsController.implementations.RI4DebugInterfaceImpl@627d20b5
+6194 1745557606842 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 RI4ProgramInterface
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 com.microchip.mplab.libs.RI4ToolsController.implementations.RI4ProgramInterfaceImpl@718b6407
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 RI4ConnectInterface
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 com.microchip.mplab.libs.PK4ToolsController.PK4ConnectInterfaceImpl@7810b173
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+6194 1745557606843 GEN4_CONNECT_DIAGNOSTICS:acceptablePIDs = [9018, 9019, 901c]
+6194 1745557606843 GEN4_CONNECT_DIAGNOSTICS:otherPIDs = [2180]
+6194 1745557606843 GEN4_CONNECT_DIAGNOSTICS:Setting selected tool type to pk4
+6194 1745557606843 GEN4_CONNECT_DIAGNOSTICS:otherPIDs = [2180]
+6194 1745557606843 GEN4_CONNECT_DIAGNOSTICS:acceptablePIDs = [9018, 9019, 901c]
+
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 RI4ControllerDiagnosticsInterface
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 com.microchip.mplab.libs.RI4ToolsController.implementations.RI4ControllerDiagnosticsInterfaceImpl@792b5629
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 ProgrammerToGo
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 com.microchip.mplab.libs.RI4ToolsController.implementations.ProgrammerToGoImpl@72d8b931
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Pre:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Status
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Post:GetInterfaceProvider
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 null
+6194 1745557606843 GEN4_TO_CONTROLLER_LOG:GEN4_INIT_INT_LOG_AVR128DB28 Return End
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.RI4Tool.ConnectionHandler.CheckForFWUpdates()
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:Created FirmwareUpdateHandler com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler@58594031
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.UpdateFirmware(FirmwareInfo, UpdateMessage)
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:areWeInBoot returned false
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:inBoot = false
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:uMode = checkingVersions
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:selectedTool = pk4
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:current toolType = pk4
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:current tool mode = pk4
+6194 1745557606851 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.GetUpdateInfo()
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Parsing file  for firmware updates
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.ParseSelectedVersionsFromJamFile()
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_boot.hex,010000
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = scripts.xml,000671
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app1 020106, 0040C000
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app2 1.11.20, 00500000
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app3 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app4 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app5 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app6 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app7 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:Jame file line = snap_app8 000000, FFFFFFFF
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:EXITING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.ri4ParseSelectedVersionsFromJamFile()
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:EXITING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.GetUpdateInfo()
+6194 1745557606852 GEN4_CONNECT_DIAGNOSTICS:current toolType = pk4
+
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:EstablishCommunincations
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 com.microchip.mplab.mdbcore.PK4Tool.PK4Com@2da7cce6
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:EstablishCommunincations
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 true
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetFirmwareInfo
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557606852 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606861 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetFirmwareInfo
+6194 1745557606861 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606861 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: Values:
+6194 1745557606861 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: boot = false, bootVer = 01.01.55, apVer = 02.01.06, fpgaVer = ff.ff.ff, scriptVer = 00.06.71, macAddress = 0495583577150514855485051485154, devID = a1020e01, devID1 = 1, devSN0 = ffffffff, devSN1 = ffffffff, serialNumber = BUR210383667, appCommitID = null, scriptCommitID = 74cdf38a4d, PCB_ID = 1
+6194 1745557606861 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+6194 1745557606868 GEN4_CONNECT_DIAGNOSTICS:appNeedsUpdate returned false
+6194 1745557606868 GEN4_CONNECT_DIAGNOSTICS:EXITING: com.microchip.mplab.mdbcore.RI4Tool.ConnectionHandler.CheckForFWUpdates()
+
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:EstablishCommunincations
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 com.microchip.mplab.mdbcore.PK4Tool.PK4Com@2da7cce6
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:EstablishCommunincations
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 true
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetFirmwareInfo
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557606868 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetFirmwareInfo
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: Values:
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: boot = false, bootVer = 01.01.55, apVer = 02.01.06, fpgaVer = ff.ff.ff, scriptVer = 00.06.71, macAddress = 0495583577150514855485051485154, devID = a1020e01, devID1 = 1, devSN0 = ffffffff, devSN1 = ffffffff, serialNumber = BUR210383667, appCommitID = null, scriptCommitID = 74cdf38a4d, PCB_ID = 1
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetFirmwareInfo
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557606876 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606883 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetFirmwareInfo
+6194 1745557606883 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606883 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: Values:
+6194 1745557606883 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: boot = false, bootVer = 01.01.55, apVer = 02.01.06, fpgaVer = ff.ff.ff, scriptVer = 00.06.71, macAddress = 0495583577150514855485051485154, devID = a1020e01, devID1 = 1, devSN0 = ffffffff, devSN1 = ffffffff, serialNumber = BUR210383667, appCommitID = null, scriptCommitID = 74cdf38a4d, PCB_ID = 1
+6194 1745557606883 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+6194 1745557606883 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.RI4Tool.ConnectionHandler.CheckForFWUpdates()
+6194 1745557606883 GEN4_CONNECT_DIAGNOSTICS:Created FirmwareUpdateHandler com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler@58594031
+6194 1745557606883 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.UpdateFirmware(FirmwareInfo, UpdateMessage)
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:areWeInBoot returned false
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:inBoot = false
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:uMode = done
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:selectedTool = pk4
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:current toolType = pk4
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:current tool mode = pk4
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.updatePk4HybridFirmware()
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:Don't upgrade fimware = false
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:ENTERING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.updatePk4HybridFirmware()
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:EXITING: com.microchip.mplab.mdbcore.pk4hybrid.pk4hybridFirmwareUpdateHandler.UpdateFirmware(FirmwareInfo, UpdateMessage)
+6194 1745557606884 GEN4_CONNECT_DIAGNOSTICS:EXITING: com.microchip.mplab.mdbcore.RI4Tool.ConnectionHandler.CheckForFWUpdates()
+
+6194 1745557606884 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:SetPowerInfo
+6194 1745557606884 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606884 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 PowerInfo: Values:
+6194 1745557606884 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 PowerInfo: shotDownSystem = false, isToolPower = false, voltage = 3.300000, useVppFirst = false, useLowVoltageProgramming = true, useMaintainActivePower = false
+6194 1745557606884 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606884 XXXX 1745557606884, Thread 6194: XXXX 1745557606884, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x39, ...  
+6194 1745557606884 XXXX 1745557606884, Thread 6194: XXXX 1745557606884, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606884 XXXX 1745557606884, Thread 6194: XXXX 1745557606884, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x46, ...  
+6194 1745557606885 XXXX 1745557606885, Thread 6194: XXXX 1745557606885, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606886 XXXX 1745557606886, Thread 6194: XXXX 1745557606885, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x44, ...  
+6194 1745557606886 XXXX 1745557606886, Thread 6194: XXXX 1745557606886, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606886 XXXX 1745557606886, Thread 6194: XXXX 1745557606886, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0xef, ...  
+6194 1745557606887 XXXX 1745557606887, Thread 6194: XXXX 1745557606887, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606887 XXXX 1745557606887, Thread 6194: XXXX 1745557606887, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x40, ...  
+6194 1745557606889 XXXX 1745557606889, Thread 6194: XXXX 1745557606889, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606889 XXXX 1745557606889, Thread 6194: XXXX 1745557606889, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x47, ...  
+6194 1745557606890 XXXX 1745557606890, Thread 6194: XXXX 1745557606890, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:SetPowerInfo
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 none
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetVoltageInfo
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557606890 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606890 XXXX 1745557606890, Thread 6194: XXXX 1745557606890, Entering Thread 6194: Commands::runScriptBasic with script contents. contents[0] = 0x47, ...  
+6194 1745557606891 XXXX 1745557606891, Thread 6194: XXXX 1745557606891, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetVoltageInfo
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 VoltagesInfo: Values:
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 VoltagesInfo: internalVdd = 3300, internalVpp = 3300, targetVdd = 3300, targetVpp = 3300, vddSense = 3300, temp = 25000, vddCurrentSense = 0, vddVoltageSense = 3300
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetFirmwareInfo
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557606891 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetFirmwareInfo
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: Values:
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 FirmwareInfo: boot = false, bootVer = 01.01.55, apVer = 02.01.06, fpgaVer = ff.ff.ff, scriptVer = 00.06.71, macAddress = 0495583577150514855485051485154, devID = a1020e01, devID1 = 1, devSN0 = ffffffff, devSN1 = ffffffff, serialNumber = BUR210383667, appCommitID = null, scriptCommitID = 74cdf38a4d, PCB_ID = 1
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:SetToolInfo
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 ToolInfo: Values:
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 ToolInfo: speedLevel = 1, PGCResistance = 4700, PGDResistance = 4700, PGCPullDir = PullDown, PGDPullDir = PullDown, ICSPSelected = Wire2
+6194 1745557606899 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557606899 XXXX 1745557606899, Thread 6194: XXXX 1745557606899, Entering Thread 6194: Commands::runScriptBasic, script name = SetSpeed, timeOut = -1 ms  
+6194 1745557606900 XXXX 1745557606900, Thread 6194: XXXX 1745557606900, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557606900 XXXX 1745557606900, Thread 6194: XXXX 1745557606900, Entering Thread 6194: Commands::runScriptBasic, script name = EnterProgMode, timeOut = -1 ms  
+6194 1745557607098 XXXX 1745557607098, Thread 6194: XXXX 1745557607098, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:SetToolInfo
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 none
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Pre:GetTargetIDInfo
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 null
+6194 1745557607098 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Payload End
+6194 1745557607099 XXXX 1745557607099, Thread 6194: XXXX 1745557607099, Entering Thread 6194: Commands::runScriptBasic, script name = GetDeviceID, timeOut = -1 ms  
+6194 1745557607101 XXXX 1745557607101, Thread 6194: XXXX 1745557607101, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607101 XXXX 1745557607101, Thread 6194: XXXX 1745557607101, Entering Thread 6194: Commands::runScriptBasic, script name = ExitProgMode, timeOut = -1 ms  
+6194 1745557607102 XXXX 1745557607102, Thread 6194: XXXX 1745557607102, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607102 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Post:GetTargetIDInfo
+6194 1745557607102 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return Value
+6194 1745557607102 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 TargetIDInfo: Values:
+6194 1745557607102 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 TargetIDInfo: DeviceID = 001e970e
+6194 1745557607102 GEN4_TO_CONTROLLER_LOG:GEN4_CONNECT_INT_LOG_AVR128DB28 Return End
+
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Pre:SendOperation
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 OperationInfo: Values:
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 OperationInfo: Type = erase, Mask = 00000000, Erase = false, Production Mode = false
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 0, End = 1ffff, Buffer Length = 0, Type = Pgm, Mask = 00000000
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 1050, End = 1058, Buffer Length = 0, Type = Cfg, Mask = 00000000
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 1040, End = 1043, Buffer Length = 0, Type = Cfg, Mask = 00000000
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 1400, End = 15ff, Buffer Length = 0, Type = EEData, Mask = 00000000
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 1080, End = 109f, Buffer Length = 0, Type = UserID, Mask = 00000000
+6194 1745557607114 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload End
+6194 1745557607114 XXXX 1745557607114, Thread 6194: XXXX 1745557607114, Entering Thread 6194: Commands::runScriptBasic, script name = EnterProgMode, timeOut = -1 ms  
+6194 1745557607313 XXXX 1745557607313, Thread 6194: XXXX 1745557607313, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607313 XXXX 1745557607313, Thread 6194: XXXX 1745557607313, Entering Thread 6194: Commands::runScriptBasic, script name = EraseChip, timeOut = -1 ms  
+6194 1745557607432 XXXX 1745557607432, Thread 6194: XXXX 1745557607432, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607432 XXXX 1745557607432, Thread 6194: XXXX 1745557607432, Entering Thread 6194: Commands::runScriptBasic, script name = ExitProgMode, timeOut = -1 ms  
+6194 1745557607433 XXXX 1745557607433, Thread 6194: XXXX 1745557607433, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607433 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Post:SendOperation
+6194 1745557607433 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return Value
+6194 1745557607433 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 None
+6194 1745557607433 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return End
+
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Pre:SendOperation
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 OperationInfo: Values:
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 OperationInfo: Type = write, Mask = 00000000, Erase = false, Production Mode = false
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 TransferInfo: Start = 0, End = 3ff, Buffer Length = 1024, Type = Pgm, Mask = 00000000
+6194 1745557607435 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload End
+6194 1745557607436 XXXX 1745557607436, Thread 6194: XXXX 1745557607436, Entering Thread 6194: Commands::runScriptBasic, script name = EnterProgMode, timeOut = -1 ms  
+6194 1745557607635 XXXX 1745557607635, Thread 6194: XXXX 1745557607635, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607635 XXXX 1745557607635, Thread 6194: XXXX 1745557607635, Entering Thread 6194: Commands::runScriptWithDownload, script name = WriteProgmem  
+6194 1745557607732 XXXX 1745557607732, Thread 6194: XXXX 1745557607732, Exiting Thread 6194: Commands::runScriptWithDownload(WriteProgmem)  
+6194 1745557607732 XXXX 1745557607732, Thread 6194: XXXX 1745557607732, Entering Thread 6194: Commands::runScriptWithUpload, script name = ReadProgmem  
+6194 1745557607733 XXXX 1745557607733, Thread 6194: XXXX 1745557607733, Entering Thread 6194: ToolCommUsb::readTransfer, sideData is 0x59 bytes long, transferDataLength is 0x400 bytes long  
+6194 1745557607762 XXXX 1745557607762, Thread 6194: XXXX 1745557607762, Exiting Thread 6194: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6194 1745557607762 XXXX 1745557607762, Thread 6194: XXXX 1745557607762, Exiting Thread 6194: Commands::runScriptWithUpload  
+6194 1745557607764 XXXX 1745557607764, Thread 6194: XXXX 1745557607764, Entering Thread 6194: Commands::runScriptBasic, script name = ExitProgMode, timeOut = -1 ms  
+6194 1745557607765 XXXX 1745557607765, Thread 6194: XXXX 1745557607765, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Post:SendOperation
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return Value
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 None
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return End
+
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Pre:endOfOperations
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 null
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Payload End
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Post:endOfOperations
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return Value
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 None
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_PROGRAM_INT_LOG_AVR128DB28 Return End
+
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:InitDebugSession
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6194 1745557607765 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6194 1745557607765 XXXX 1745557607765, Thread 6194: XXXX 1745557607765, Entering Thread 6194: Commands::runScriptBasic, script name = EnterDebugMode, timeOut = 10000 ms  
+6194 1745557607977 XXXX 1745557607977, Thread 6194: XXXX 1745557607977, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607977 XXXX 1745557607977, Thread 6194: XXXX 1745557607977, Entering Thread 6194: Commands::runScriptBasic, script name = Halt, timeOut = -1 ms  
+6194 1745557607978 XXXX 1745557607978, Thread 6194: XXXX 1745557607978, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557607978 XXXX 1745557607978, Thread 6194: XXXX 1745557607978, Entering Thread 6194: Commands::runScriptBasic, script name = DebugReset, timeOut = -1 ms  
+6194 1745557608044 XXXX 1745557608044, Thread 6194: XXXX 1745557608044, Exiting Thread 6194: Commands::runScriptBasic  
+6194 1745557608044 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:InitDebugSession
+6194 1745557608044 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6194 1745557608044 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 none
+6194 1745557608044 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:setTraceDescriptor
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 com.microchip.mplab.libs.RI4ToolsController.DataClasses.TraceDescriptor@4ec357aa
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:setTraceDescriptor
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 none
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:GetPC
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6202 1745557608056 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6202 1745557608056 XXXX 1745557608056, Thread 6202: XXXX 1745557608056, Entering Thread 6202: Commands::runScriptBasic, script name = GetPC, timeOut = -1 ms  
+6202 1745557608058 XXXX 1745557608058, Thread 6202: XXXX 1745557608058, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608058 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:GetPC
+6202 1745557608058 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6202 1745557608058 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 0
+6202 1745557608058 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6202 1745557608060 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:RunTarget
+6202 1745557608060 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6202 1745557608060 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 com.microchip.mplab.mdbcore.RI4Tool.atmelice.AIceDebugHandlerWithBP@4afcdaaa
+6202 1745557608060 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6202 1745557608061 XXXX 1745557608061, Thread 6202: XXXX 1745557608060, Entering Thread 6202: Commands::runScriptBasic, script name = Run, timeOut = -1 ms  
+6202 1745557608062 XXXX 1745557608062, Thread 6202: XXXX 1745557608062, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608062 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:RunTarget
+6202 1745557608062 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6202 1745557608062 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6202 1745557608062 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+6202 1745557608319 XXXX 1745557608319, Thread 6202: XXXX 1745557608319, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608321 XXXX 1745557608321, Thread 6202: XXXX 1745557608321, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608419 XXXX 1745557608419, Thread 6202: XXXX 1745557608419, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608420 XXXX 1745557608420, Thread 6202: XXXX 1745557608420, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608520 XXXX 1745557608520, Thread 6202: XXXX 1745557608520, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608522 XXXX 1745557608522, Thread 6202: XXXX 1745557608522, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608620 XXXX 1745557608620, Thread 6202: XXXX 1745557608620, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608621 XXXX 1745557608621, Thread 6202: XXXX 1745557608621, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608721 XXXX 1745557608721, Thread 6202: XXXX 1745557608721, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608722 XXXX 1745557608722, Thread 6202: XXXX 1745557608722, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608822 XXXX 1745557608822, Thread 6202: XXXX 1745557608822, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608824 XXXX 1745557608824, Thread 6202: XXXX 1745557608824, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557608923 XXXX 1745557608923, Thread 6202: XXXX 1745557608923, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557608924 XXXX 1745557608924, Thread 6202: XXXX 1745557608924, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609023 XXXX 1745557609023, Thread 6202: XXXX 1745557609023, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609024 XXXX 1745557609024, Thread 6202: XXXX 1745557609024, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609125 XXXX 1745557609125, Thread 6202: XXXX 1745557609125, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609126 XXXX 1745557609126, Thread 6202: XXXX 1745557609126, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609226 XXXX 1745557609226, Thread 6202: XXXX 1745557609226, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609227 XXXX 1745557609227, Thread 6202: XXXX 1745557609227, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609327 XXXX 1745557609327, Thread 6202: XXXX 1745557609327, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609330 XXXX 1745557609330, Thread 6202: XXXX 1745557609330, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609427 XXXX 1745557609427, Thread 6202: XXXX 1745557609427, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609428 XXXX 1745557609428, Thread 6202: XXXX 1745557609428, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609529 XXXX 1745557609529, Thread 6202: XXXX 1745557609529, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609531 XXXX 1745557609531, Thread 6202: XXXX 1745557609531, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609629 XXXX 1745557609629, Thread 6202: XXXX 1745557609629, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609630 XXXX 1745557609630, Thread 6202: XXXX 1745557609630, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609729 XXXX 1745557609729, Thread 6202: XXXX 1745557609729, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609730 XXXX 1745557609730, Thread 6202: XXXX 1745557609730, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609830 XXXX 1745557609830, Thread 6202: XXXX 1745557609830, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609831 XXXX 1745557609831, Thread 6202: XXXX 1745557609831, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557609932 XXXX 1745557609932, Thread 6202: XXXX 1745557609932, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557609933 XXXX 1745557609933, Thread 6202: XXXX 1745557609933, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610033 XXXX 1745557610033, Thread 6202: XXXX 1745557610033, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610034 XXXX 1745557610034, Thread 6202: XXXX 1745557610034, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610133 XXXX 1745557610133, Thread 6202: XXXX 1745557610133, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610136 XXXX 1745557610136, Thread 6202: XXXX 1745557610136, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610234 XXXX 1745557610234, Thread 6202: XXXX 1745557610234, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610235 XXXX 1745557610235, Thread 6202: XXXX 1745557610235, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610336 XXXX 1745557610336, Thread 6202: XXXX 1745557610336, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610337 XXXX 1745557610337, Thread 6202: XXXX 1745557610337, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610438 XXXX 1745557610438, Thread 6202: XXXX 1745557610438, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610439 XXXX 1745557610439, Thread 6202: XXXX 1745557610439, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610540 XXXX 1745557610540, Thread 6202: XXXX 1745557610540, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610541 XXXX 1745557610541, Thread 6202: XXXX 1745557610541, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610640 XXXX 1745557610640, Thread 6202: XXXX 1745557610640, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610641 XXXX 1745557610641, Thread 6202: XXXX 1745557610641, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610741 XXXX 1745557610741, Thread 6202: XXXX 1745557610741, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610742 XXXX 1745557610742, Thread 6202: XXXX 1745557610742, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610842 XXXX 1745557610842, Thread 6202: XXXX 1745557610842, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610843 XXXX 1745557610843, Thread 6202: XXXX 1745557610843, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557610943 XXXX 1745557610943, Thread 6202: XXXX 1745557610943, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557610944 XXXX 1745557610944, Thread 6202: XXXX 1745557610944, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611044 XXXX 1745557611044, Thread 6202: XXXX 1745557611044, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611045 XXXX 1745557611045, Thread 6202: XXXX 1745557611045, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611145 XXXX 1745557611145, Thread 6202: XXXX 1745557611145, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611148 XXXX 1745557611148, Thread 6202: XXXX 1745557611148, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611245 XXXX 1745557611245, Thread 6202: XXXX 1745557611245, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611246 XXXX 1745557611246, Thread 6202: XXXX 1745557611246, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611346 XXXX 1745557611346, Thread 6202: XXXX 1745557611346, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611347 XXXX 1745557611347, Thread 6202: XXXX 1745557611347, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611448 XXXX 1745557611448, Thread 6202: XXXX 1745557611448, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611449 XXXX 1745557611449, Thread 6202: XXXX 1745557611449, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611549 XXXX 1745557611549, Thread 6202: XXXX 1745557611549, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611550 XXXX 1745557611550, Thread 6202: XXXX 1745557611550, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611650 XXXX 1745557611650, Thread 6202: XXXX 1745557611650, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611652 XXXX 1745557611652, Thread 6202: XXXX 1745557611652, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611751 XXXX 1745557611751, Thread 6202: XXXX 1745557611751, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611752 XXXX 1745557611752, Thread 6202: XXXX 1745557611752, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611852 XXXX 1745557611852, Thread 6202: XXXX 1745557611852, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611855 XXXX 1745557611855, Thread 6202: XXXX 1745557611855, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557611952 XXXX 1745557611952, Thread 6202: XXXX 1745557611952, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557611954 XXXX 1745557611954, Thread 6202: XXXX 1745557611954, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612053 XXXX 1745557612053, Thread 6202: XXXX 1745557612053, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612054 XXXX 1745557612054, Thread 6202: XXXX 1745557612054, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612155 XXXX 1745557612155, Thread 6202: XXXX 1745557612155, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612157 XXXX 1745557612157, Thread 6202: XXXX 1745557612157, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612255 XXXX 1745557612255, Thread 6202: XXXX 1745557612255, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612256 XXXX 1745557612256, Thread 6202: XXXX 1745557612256, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612355 XXXX 1745557612355, Thread 6202: XXXX 1745557612355, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612356 XXXX 1745557612356, Thread 6202: XXXX 1745557612356, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612456 XXXX 1745557612456, Thread 6202: XXXX 1745557612456, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612457 XXXX 1745557612457, Thread 6202: XXXX 1745557612457, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612557 XXXX 1745557612557, Thread 6202: XXXX 1745557612557, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612558 XXXX 1745557612558, Thread 6202: XXXX 1745557612558, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612657 XXXX 1745557612657, Thread 6202: XXXX 1745557612657, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612660 XXXX 1745557612660, Thread 6202: XXXX 1745557612660, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612758 XXXX 1745557612758, Thread 6202: XXXX 1745557612758, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612760 XXXX 1745557612760, Thread 6202: XXXX 1745557612760, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612859 XXXX 1745557612859, Thread 6202: XXXX 1745557612859, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612860 XXXX 1745557612860, Thread 6202: XXXX 1745557612860, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557612960 XXXX 1745557612960, Thread 6202: XXXX 1745557612960, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557612961 XXXX 1745557612961, Thread 6202: XXXX 1745557612961, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613060 XXXX 1745557613060, Thread 6202: XXXX 1745557613060, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613061 XXXX 1745557613061, Thread 6202: XXXX 1745557613061, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613161 XXXX 1745557613161, Thread 6202: XXXX 1745557613161, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613161 XXXX 1745557613161, Thread 6202: XXXX 1745557613161, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613261 XXXX 1745557613261, Thread 6202: XXXX 1745557613261, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613262 XXXX 1745557613262, Thread 6202: XXXX 1745557613262, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613362 XXXX 1745557613362, Thread 6202: XXXX 1745557613362, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613363 XXXX 1745557613363, Thread 6202: XXXX 1745557613363, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613463 XXXX 1745557613463, Thread 6202: XXXX 1745557613463, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613464 XXXX 1745557613464, Thread 6202: XXXX 1745557613464, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613564 XXXX 1745557613564, Thread 6202: XXXX 1745557613564, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613565 XXXX 1745557613565, Thread 6202: XXXX 1745557613565, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613664 XXXX 1745557613664, Thread 6202: XXXX 1745557613664, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613667 XXXX 1745557613667, Thread 6202: XXXX 1745557613667, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613764 XXXX 1745557613764, Thread 6202: XXXX 1745557613764, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613765 XXXX 1745557613765, Thread 6202: XXXX 1745557613765, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613864 XXXX 1745557613864, Thread 6202: XXXX 1745557613864, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613865 XXXX 1745557613865, Thread 6202: XXXX 1745557613865, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557613964 XXXX 1745557613964, Thread 6202: XXXX 1745557613964, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557613966 XXXX 1745557613966, Thread 6202: XXXX 1745557613966, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614065 XXXX 1745557614065, Thread 6202: XXXX 1745557614065, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614067 XXXX 1745557614067, Thread 6202: XXXX 1745557614067, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614165 XXXX 1745557614165, Thread 6202: XXXX 1745557614165, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614166 XXXX 1745557614166, Thread 6202: XXXX 1745557614166, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614266 XXXX 1745557614266, Thread 6202: XXXX 1745557614266, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614266 XXXX 1745557614266, Thread 6202: XXXX 1745557614266, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614368 XXXX 1745557614368, Thread 6202: XXXX 1745557614368, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614370 XXXX 1745557614370, Thread 6202: XXXX 1745557614370, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614468 XXXX 1745557614468, Thread 6202: XXXX 1745557614468, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614469 XXXX 1745557614469, Thread 6202: XXXX 1745557614469, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614570 XXXX 1745557614570, Thread 6202: XXXX 1745557614570, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614572 XXXX 1745557614572, Thread 6202: XXXX 1745557614572, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614671 XXXX 1745557614671, Thread 6202: XXXX 1745557614671, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614673 XXXX 1745557614673, Thread 6202: XXXX 1745557614673, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614771 XXXX 1745557614771, Thread 6202: XXXX 1745557614771, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614772 XXXX 1745557614772, Thread 6202: XXXX 1745557614772, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614871 XXXX 1745557614871, Thread 6202: XXXX 1745557614871, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614872 XXXX 1745557614872, Thread 6202: XXXX 1745557614872, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557614972 XXXX 1745557614972, Thread 6202: XXXX 1745557614972, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557614973 XXXX 1745557614973, Thread 6202: XXXX 1745557614973, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557615072 XXXX 1745557615072, Thread 6202: XXXX 1745557615072, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557615073 XXXX 1745557615073, Thread 6202: XXXX 1745557615073, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557615172 XXXX 1745557615172, Thread 6202: XXXX 1745557615172, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557615174 XXXX 1745557615174, Thread 6202: XXXX 1745557615174, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557615272 XXXX 1745557615272, Thread 6202: XXXX 1745557615272, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557615273 XXXX 1745557615273, Thread 6202: XXXX 1745557615273, Exiting Thread 6202: Commands::runScriptBasic  
+
+6202 1745557615531 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:HaltTarget
+6202 1745557615531 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6202 1745557615531 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6202 1745557615531 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6202 1745557615531 XXXX 1745557615531, Thread 6202: XXXX 1745557615531, Entering Thread 6202: Commands::runScriptBasic, script name = Halt, timeOut = -1 ms  
+6202 1745557615533 XXXX 1745557615533, Thread 6202: XXXX 1745557615533, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557615533 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:HaltTarget
+6202 1745557615533 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6202 1745557615533 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6202 1745557615533 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+6202 1745557615533 XXXX 1745557615533, Thread 6202: XXXX 1745557615533, Entering Thread 6202: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+6202 1745557615535 XXXX 1745557615535, Thread 6202: XXXX 1745557615535, Exiting Thread 6202: Commands::runScriptBasic  
+
+6202 1745557615537 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:GetPC
+6202 1745557615537 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6202 1745557615537 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6202 1745557615537 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6202 1745557615537 XXXX 1745557615537, Thread 6202: XXXX 1745557615537, Entering Thread 6202: Commands::runScriptBasic, script name = GetPC, timeOut = -1 ms  
+6202 1745557615538 XXXX 1745557615538, Thread 6202: XXXX 1745557615538, Exiting Thread 6202: Commands::runScriptBasic  
+6202 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:GetPC
+6202 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6202 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1b6
+6202 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:GetPC
+6182 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6182 1745557615538 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615538 XXXX 1745557615538, Thread 6182: XXXX 1745557615538, Entering Thread 6182: Commands::runScriptBasic, script name = GetPC, timeOut = -1 ms  
+6182 1745557615541 XXXX 1745557615541, Thread 6182: XXXX 1745557615541, Exiting Thread 6182: Commands::runScriptBasic  
+6182 1745557615541 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:GetPC
+6182 1745557615541 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615541 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1b6
+6182 1745557615541 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3f
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3f
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 1
+6182 1745557615544 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615544 XXXX 1745557615544, Thread 6182: XXXX 1745557615544, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615544 XXXX 1745557615544, Thread 6182: XXXX 1745557615544, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x1 bytes long  
+6182 1745557615547 XXXX 1745557615547, Thread 6182: XXXX 1745557615547, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615547 XXXX 1745557615547, Thread 6182: XXXX 1745557615547, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615547 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615547 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615547 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615547 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3d
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3e
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615549 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615549 XXXX 1745557615549, Thread 6182: XXXX 1745557615549, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615549 XXXX 1745557615549, Thread 6182: XXXX 1745557615549, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615552 XXXX 1745557615552, Thread 6182: XXXX 1745557615552, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615552 XXXX 1745557615552, Thread 6182: XXXX 1745557615552, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615552 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615552 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615552 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615552 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3d
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3e
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615553 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615553 XXXX 1745557615553, Thread 6182: XXXX 1745557615553, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615553 XXXX 1745557615553, Thread 6182: XXXX 1745557615553, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615556 XXXX 1745557615556, Thread 6182: XXXX 1745557615556, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615556 XXXX 1745557615556, Thread 6182: XXXX 1745557615556, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615556 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615556 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615556 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615556 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 NMMR
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1c
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1d
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615557 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615557 XXXX 1745557615557, Thread 6182: XXXX 1745557615557, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615557 XXXX 1745557615557, Thread 6182: XXXX 1745557615557, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615558 XXXX 1745557615558, Thread 6182: XXXX 1745557615558, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615558 XXXX 1745557615558, Thread 6182: XXXX 1745557615558, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3d
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3e
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615558 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615558 XXXX 1745557615558, Thread 6182: XXXX 1745557615558, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615558 XXXX 1745557615558, Thread 6182: XXXX 1745557615558, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615560 XXXX 1745557615560, Thread 6182: XXXX 1745557615560, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615560 XXXX 1745557615560, Thread 6182: XXXX 1745557615560, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3d
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3e
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615560 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615560 XXXX 1745557615560, Thread 6182: XXXX 1745557615560, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615560 XXXX 1745557615560, Thread 6182: XXXX 1745557615560, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615561 XXXX 1745557615561, Thread 6182: XXXX 1745557615561, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615561 XXXX 1745557615561, Thread 6182: XXXX 1745557615561, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615561 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615561 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615561 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615561 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 NMMR
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1c
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 1d
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615563 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615563 XXXX 1745557615563, Thread 6182: XXXX 1745557615563, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615563 XXXX 1745557615563, Thread 6182: XXXX 1745557615563, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615564 XXXX 1745557615564, Thread 6182: XXXX 1745557615564, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615564 XXXX 1745557615564, Thread 6182: XXXX 1745557615564, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615564 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615564 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615564 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615564 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 18
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 18
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 1
+6182 1745557615565 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615565 XXXX 1745557615565, Thread 6182: XXXX 1745557615565, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615565 XXXX 1745557615565, Thread 6182: XXXX 1745557615565, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x1 bytes long  
+6182 1745557615566 XXXX 1745557615566, Thread 6182: XXXX 1745557615566, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615566 XXXX 1745557615566, Thread 6182: XXXX 1745557615566, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615566 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615566 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615566 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615566 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 NMMR
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 16
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 16
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 1
+6182 1745557615567 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615568 XXXX 1745557615568, Thread 6182: XXXX 1745557615568, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615568 XXXX 1745557615568, Thread 6182: XXXX 1745557615568, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x1 bytes long  
+6182 1745557615569 XXXX 1745557615569, Thread 6182: XXXX 1745557615569, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615569 XXXX 1745557615569, Thread 6182: XXXX 1745557615569, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615569 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615569 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615569 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615569 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:DebugReadTargetMemory
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 FileRegs
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3d
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 3e
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Length = 2
+6182 1745557615641 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6182 1745557615641 XXXX 1745557615641, Thread 6182: XXXX 1745557615641, Entering Thread 6182: Commands::runScriptWithUpload, script name = ReadMem8  
+6182 1745557615641 XXXX 1745557615641, Thread 6182: XXXX 1745557615641, Entering Thread 6182: ToolCommUsb::readTransfer, sideData is 0x23 bytes long, transferDataLength is 0x2 bytes long  
+6182 1745557615644 XXXX 1745557615644, Thread 6182: XXXX 1745557615644, Exiting Thread 6182: ToolCommUsb::readTransfer,  cr.status = 0x0  
+6182 1745557615644 XXXX 1745557615644, Thread 6182: XXXX 1745557615644, Exiting Thread 6182: Commands::runScriptWithUpload  
+6182 1745557615644 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Post:DebugReadTargetMemory
+6182 1745557615644 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return Value
+6182 1745557615644 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 true
+6182 1745557615644 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Return End
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:Calling Update on plug and play observer com.microchip.mplab.mdbcore.RI4Tool.RI4ToolBase$RI4PlugNPlayObserver@7c5ea98c
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:Entering plug and play Update(). Attached PID = 9018
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:Entering MPLABCommEvent handler
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:MPLABCommEvent.pid = 9018
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:eventType = MPLABCOMM_TOOL_UNPLUGGED
+149 1745558137270 GEN4_CONNECT_DIAGNOSTICS:Exiting plug and play Update()
+6184 1745558138274 GEN4_CONNECT_DIAGNOSTICS:MPLABCommTool is null
+
+6184 1745558138274 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Pre:EndDebugSession
+6184 1745558138274 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload
+6184 1745558138274 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 null
+6184 1745558138274 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_AVR128DB28 Payload End
+6184 1745558138274 XXXX 1745558138274, Thread 6184: XXXX 1745558138274, Entering Thread 6184: Commands::runScriptBasic, script name = ExitDebugMode, timeOut = -1 ms  
+6184 1745558138274 XXXX 1745558138274, Thread 6184: com.Send returned false 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: transfer: exception after writeHeaderAndGetResult null 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: XXXX 1745558138274, Entering Thread 6184: ToolCommUsb::recoverFromProtocolError, type = NO_SCRIPT  
+6184 1745558138274 XXXX 1745558138274, Thread 6184: Send Abort Script Engine Command 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: XXXX 1745558138274, Entering Thread 6184: ToolCommUsb::killScriptEngine  
+6184 1745558138274 XXXX 1745558138274, Thread 6184: com.Send returned false 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: Failed sending Abort Script Engine Command. Set nuclear option = true 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: About to nuke 
+6184 1745558138274 XXXX 1745558138274, Thread 6184: XXXX 1745558138274, Entering Thread 6184: ToolCommUsb::nuclearOption  
+6184 1745558138274 XXXX 1745558138274, Thread 6184: com.Send returned false 
